@@ -17,7 +17,7 @@ La arquitectura de conectados se basa en una estructura de tres capas.
 
 ![CONECTADOS INF331-1](https://github.com/user-attachments/assets/b82e6991-97d2-49d6-b49a-08ddcbac2604)
 
-* Flujo de comunicación. *
+**Flujo de comunicación.**
 * Cliente: Interactúa con el frontend para buscar y agendar servicios, se comunica indirectamente con el backend vía HTTP.
 * Prestador: Publica servicios, revisa solicitudes desde frontend.
 * Backend: Expone endpoints REST organizados por entidades. Realiza validaciones, lógica de negocio, acceso a datos.
