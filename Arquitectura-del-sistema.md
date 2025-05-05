@@ -14,6 +14,7 @@ La arquitectura de conectados se basa en una estructura de tres capas.
 * Gestión de tareas: Jira + Slack
 
 **Interacción en el sistema**
+
 ![CONECTADOS INF331-1](https://github.com/user-attachments/assets/b82e6991-97d2-49d6-b49a-08ddcbac2604)
 
 ** Flujo de comunicación. **
