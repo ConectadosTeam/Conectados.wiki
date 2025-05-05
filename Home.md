@@ -3,4 +3,4 @@
 Está orientada principalmente a trabajadores independientes que deseen ofrecer sus servicios, y a personas que buscan contratar ayuda con distintos trabajos informales. 
 
 Páginas de la wiki:
-[Ver arquitectura del sistema →](./Arquitectura del sistema.) 
+[Ver arquitectura del sistema →](./Arquitectura-del-sistema.) 
