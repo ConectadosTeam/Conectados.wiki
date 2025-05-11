@@ -24,7 +24,6 @@ Una vez enviado el formulario, se habilitarán las funcionalidades correspondien
 
 
 
-
 ### • Requerimiento 2
 
 **ID:** RFN-02  
