@@ -10,7 +10,7 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 
 ## Trabajo Realizado
 
-- [Flujos de Acción →](https://github.com/ConectadosTeam/Conectados/wiki/Trabajo-Realizado)
+- [Flujos de Acción →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
 
 ## Evidencia del Trabajo 
  
