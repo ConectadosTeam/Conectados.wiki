@@ -1,1 +1,1 @@
-aa
+Estrategia de Pruebas: Descripción de la metodología de pruebas adoptada, tipos de pruebas realizadas (unitarias, de integración, etc.), pruebas de Frontend, Backend, herramientas empleadas y cobertura de pruebas.
