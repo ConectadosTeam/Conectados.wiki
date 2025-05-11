@@ -52,7 +52,7 @@ A continuación se presentan los requerimientos funcionales que respaldan los fl
 - [RFN-07 – Panel personal del usuario Prestador](#requerimiento-7)
 
 
-## 🧩 Observaciones
+##  Observaciones
 
 - La implementación se realizó de manera modular, permitiendo el avance paralelo e independiente del frontend y backend.
 - Se utilizaron ramas y control de versiones en GitHub, manteniendo un flujo de trabajo claro y organizado.
