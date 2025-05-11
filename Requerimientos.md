@@ -210,6 +210,158 @@ El perfil también deberá permitir agendar un servicio o iniciar un chat.
 3. El perfil no puede ser accedido si el prestador ha sido suspendido o bloqueado por el sistema.  
 
 
+### • Requerimiento 9
+
+**ID:** RFN-09  
+**Nombre:** Notificaciones automáticas por eventos  
+**Prioridad:** Alta-Media → Asegura que los usuarios estén informados de cambios relevantes, reduciendo errores y mejorando la experiencia general de uso.
+
+**Descripción:**  
+El sistema deberá generar notificaciones automáticas asociadas a eventos relevantes según el rol activo del usuario. Estas notificaciones serán almacenadas en el sistema y se mostraran en el panel de cada usuario.
+
+Cada tipo de usuario recibirá notificaciones adaptadas a sus actividades:
+
+- **Buscadores:** Por confirmación, cancelación o modificación de citas, recepción de nuevos mensajes y recordatorios de servicios próximos.  
+- **Prestadores:** Por nuevas reservas, cancelaciones de clientes, mensajes nuevos y nuevas reseñas recibidas.  
+- **Administradores:** Por reportes de usuarios o contenido, actividad inusual o alertas del sistema.
+
+Las notificaciones deberán incluir al menos:
+
+- Fecha y hora  
+- Tipo (CitaConfirmada, MensajeNuevo, CitaCancelada, ReseñaNueva, ReporteRecibido, entre otros)  
+- Contenido (resumen textual del evento)
+
+**Criterios de aceptación:**
+1. El sistema debe generar una notificación en tiempo real cada vez que ocurra un evento relevante, de acuerdo con el rol del usuario.  
+2. Las notificaciones deben mostrarse en la interfaz de usuario (panel personal).  
+3. El contenido de la notificación debe ser claro, indicando tipo de evento, fecha y personas involucradas si aplica.  
+4. El historial de notificaciones debe estar disponible para consulta desde el panel personal.
+
+**Restricciones y validaciones:**
+1. No se deben duplicar notificaciones para un mismo evento y cuenta.  
+2. Las notificaciones deben almacenarse con su fecha, hora, tipo y contenido.
+3. Las notificaciones deben mostrarse en orden cronológico.
+
+
+### • Requerimiento 10
+
+**ID:** RFN-10  
+**Nombre:** Chat interno entre usuarios  
+**Prioridad:** Media → Facilita coordinación, sin embargo, el sistema podría funcionar inicialmente sin esta opción.
+
+**Descripción:**  
+El sistema deberá permitir que los usuarios con rol *BUSCADOR* se comuniquen directamente con prestadores mediante una interfaz de chat en tiempo real.  
+El historial de mensajes será accesible desde el panel personal.
+
+**Criterios de aceptación:**
+1. El usuario puede iniciar una conversación desde el perfil del prestador.  
+2. Los mensajes se envían y reciben en tiempo real.  
+3. El sistema guarda todo el historial y lo muestra correctamente.
+
+**Restricciones y validaciones:**
+1. El mensaje debe tener un máximo de 1000 caracteres.  
+2. No se permiten archivos adjuntos ni enlaces externos.
+
+
+
+### • Requerimiento 11
+
+**ID:** RFN-11  
+**Nombre:** Calificación de servicios  
+**Prioridad:** Media → Mejora la comunicación directa entre buscador y prestador. Aunque no esencial para operar, reduce fricciones y malentendidos.
+
+**Descripción:**  
+El sistema deberá permitir a los usuarios con rol *BUSCADOR* calificar un servicio luego de su realización.  
+La calificación podrá realizarse desde el historial de citas del usuario, únicamente si la cita correspondiente ha sido marcada como "completada".
+
+La evaluación incluirá:
+- Una puntuación entre 1 y 5 estrellas  
+- Un comentario   
+
+Cada usuario podrá emitir una única calificación por servicio reservado.  
+Las calificaciones serán visibles en desde el detalle del servicio del prestador.
+
+**Criterios de aceptación:**
+1. El sistema muestra un botón “Dejar reseña” solo para servicios completados.  
+2. El usuario puede dejar una calificación desde su historial de citas.  
+3. El sistema acepta solo una calificación por cada cita.  
+4. La calificación se publica automáticamente en el perfil del prestador.  
+5. El sistema confirma visualmente el éxito del envío.
+
+**Restricciones y validaciones:**
+1. El comentario debe tener entre 5 y 500 caracteres.  
+2. El usuario no podrá modificar ni eliminar la calificación después de enviarla.
+
+
+### • Requerimiento 12
+
+**ID:** RFN-12  
+**Nombre:** Edición de perfil personal del usuario  
+**Prioridad:** Media → Permite mantener la información actualizada, pero su impacto es más complementario que esencial.
+
+**Descripción:**  
+El sistema deberá permitir que cualquier usuario registrado edite su información personal desde su panel personal.  
+Los campos editables incluyen: correo electrónico, contraseña y foto de perfil.  
+Los cambios se aplican de inmediato tras su validación.
+
+**Criterios de aceptación:**
+1. El usuario puede acceder a “Editar perfil” desde su panel.  
+2. El sistema valida los datos antes de guardarlos.  
+3. Se muestra un mensaje de confirmación tras editar correctamente.  
+4. El nuevo correo no debe coincidir con otro ya registrado.
+
+**Restricciones y validaciones:**
+1. La contraseña debe tener al menos 8 caracteres, una mayúscula y un número.  
+2. El nuevo correo debe tener formato válido y ser único en el sistema.  
+3. Los cambios se reflejan de forma inmediata.
+
+
+
+### • Requerimiento 13
+
+**ID:** RFN-13  
+**Nombre:** Panel de administración del sistema  
+**Prioridad:** Medio-Baja → Permite controlar contenido y comportamiento de usuarios, pero no interviene directamente en el flujo central de contratación.
+
+**Descripción:**  
+El sistema deberá incluir un panel exclusivo para el administrador que permita gestionar usuarios, servicios publicados, reseñas y reportes.  
+Desde este panel, el administrador podrá aprobar, editar, suspender o eliminar contenidos, y emitir advertencias.  
+Toda acción deberá ser registrada para auditoría.
+
+**Criterios de aceptación:**
+1. El administrador puede visualizar listados filtrables por tipo de contenido.  
+2. Puede aplicar acciones sobre cada elemento con confirmación previa.  
+3. El acceso al panel está restringido a cuentas con rol administrativo.
+
+**Restricciones y validaciones:**
+1. Solo usuarios autenticados con privilegios de administrador pueden acceder al panel.  
+2. No se permite eliminar contenido sin una confirmación explícita del administrador.
+
+
+
+### • Requerimiento 14
+
+**ID:** RFN-14  
+**Nombre:** Cambio de rol posterior al registro  
+**Prioridad:** Baja → Aumenta la flexibilidad de los usuarios, pero no es imprescindible para el funcionamiento inicial de la plataforma.
+
+**Descripción:**  
+El sistema deberá permitir que los usuarios registrados puedan cambiar su rol inicial desde el panel personal.  
+El usuario podrá pasar de “Buscador” a “Prestador” o viceversa.  
+Si selecciona “Ofrecer servicios”, deberá completar su perfil de prestador antes de activar el nuevo rol.  
+Las funcionalidades del nuevo rol se habilitarán una vez validada la información correspondiente.
+
+**Criterios de aceptación:**
+1. El usuario puede acceder a la opción “Cambiar rol” desde su panel personal.  
+2. Si selecciona “Prestador”, el sistema lo redirige al formulario de creación de perfil.  
+3. El sistema valida los datos y confirma el cambio de rol.  
+4. Se habilitan las funcionalidades del nuevo rol sin afectar el rol anterior.
+
+**Restricciones y validaciones:**
+1. El usuario no puede eliminar su rol anterior, solo añadir un nuevo rol.  
+2. El cambio de rol requiere completar todos los campos obligatorios del nuevo perfil.  
+3. El cambio de rol debe quedar registrado en el historial del usuario.
+
 
 
 
