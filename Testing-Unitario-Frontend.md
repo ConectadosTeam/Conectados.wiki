@@ -32,6 +32,28 @@ Este documento describe las pruebas automatizadas realizadas con **Jest + React 
 
 ---
 
+## Cómo ejecutar las pruebas
+
+Asegúrate de tener Jest y React Testing Library instalados. Puedes ejecutar todas las pruebas con:
+
+```bash
+npm test
+```
+
+También puedes correr un archivo específico, por ejemplo:
+
+```bash
+npm test CreateServicePage.test.jsx
+```
+
+Para ver la cobertura de pruebas:
+
+```bash
+npm test -- --coverage
+```
+
+---
+
 ## Componentes
 
 ### `AvailabilityCalendar.test.jsx`
