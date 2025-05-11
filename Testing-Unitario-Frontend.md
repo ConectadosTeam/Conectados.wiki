@@ -20,6 +20,15 @@ Este documento describe las pruebas automatizadas realizadas con **Jest + React 
 - [Páginas](#páginas)
   - [CreateServicePage](#createservicepagetestjsx)
   - [EditServicePage](#editservicepagetestjsx)
+  - [HomePage](#homepagetestjsx)
+  - [LoginPage](#loginpagetestjsx)
+  - [ProDashboard](#prodashboardtestjsx)
+  - [ProProfilePage](#proprofilepagetestjsx)
+  - [RegisterPage](#registerpagetestjsx)
+  - [RegisterProPage](#registerpropagetestjsx)
+  - [SearchPage](#searchpagetestjsx)
+  - [ServiceDetailPage](#servicedetailpagetestjsx)
+  - [UserDashboard](#userdashboardtestjsx)
 
 ---
 
@@ -86,3 +95,39 @@ Este documento describe las pruebas automatizadas realizadas con **Jest + React 
 - **Acceso restringido:** Redirige si el usuario no es dueño del servicio.
 - **Carga previa:** Muestra los datos cargados para edición.
 - **Validación y edición:** Muestra errores y simula actualización con éxito.
+
+### `HomePage.test.jsx`
+- **Renderización:** Muestra sección de categorías, destacados y testimonios.
+- **Navegación:** Los botones llevan a búsqueda y registro de profesionales.
+
+### `LoginPage.test.jsx`
+- **Formulario:** Valida credenciales correctas e incorrectas.
+- **Redirección:** Según el tipo de usuario (cliente o profesional).
+
+### `RegisterPage.test.jsx`
+- **Validaciones:** Muestra error por contraseñas diferentes o email repetido.
+- **Registro:** Simula registro exitoso y redirige a `/user-dashboard`.
+
+### `RegisterProPage.test.jsx`
+- **Validaciones:** Muestra errores por disponibilidad vacía o email repetido.
+- **Registro:** Crea un usuario profesional y redirige a `/pro-dashboard`.
+
+### `ProDashboard.test.jsx`
+- **Tablas:** Renderiza servicios, citas y historial según la pestaña.
+- **Eliminar:** Muestra modal de confirmación y elimina el servicio.
+
+### `ProProfilePage.test.jsx`
+- **Carga:** Muestra perfil, servicios y testimonios del profesional.
+- **Fallbacks:** Indica si no hay servicios o testimonios.
+
+### `SearchPage.test.jsx`
+- **Filtros:** Aplica búsqueda, categoría y precio correctamente.
+- **Resultados:** Muestra tarjetas o mensaje si no hay coincidencias.
+
+### `ServiceDetailPage.test.jsx`
+- **Carga:** Muestra información del servicio y proveedor.
+- **Reserva:** Valida campos, simula reserva o exige login.
+
+### `UserDashboard.test.jsx`
+- **Tabs:** Muestra próximas, historial y canceladas.
+- **Acciones:** Cancela o reprograma una reserva con formularios y validación.
