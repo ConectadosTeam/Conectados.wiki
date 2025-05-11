@@ -20,6 +20,7 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 
 - [Testing Funcional Manual →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual)
 - [Testing Unitario →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario)
+- [Testing Unitario Frontend→](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend)
 - [Pruebas Funcionales Backend](https://github.com/ConectadosTeam/Conectados/wiki/Pruebas-Funcionales-Backend)
 
 ## Supuestos y Dependencias
