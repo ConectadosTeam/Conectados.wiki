@@ -12,7 +12,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 * **Entrada:** nombre, correo, contraseña
 * **Rol seleccionado:** BUSCADOR
-* **Resultado esperado:** 200 OK
+* **Resultado esperado:** 200 OK y el usuario registrado correctamente.
 * **Resultado obtenido:** ✅ 200 OK
 * **Observación:** El usuario fue registrado correctamente con el rol BUSCADOR y sin errores.
 
@@ -53,7 +53,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 <img src="https://github.com/user-attachments/assets/3eae9b69-dc23-4b75-a900-4d8a7e9c4099" alt="Obtener Usuario" width="500"/>
 
-* **Entrada:** ID válido de un usuario existente
+* **Entrada:** ID válido de un usuario existente (`/api/usuarios/id/{id}`)
 * **Resultado esperado:** 200 OK y detalle completo del usuario
 * **Resultado obtenido:** ✅ 200 OK
 * **Observación:** Se obtuvo correctamente el detalle del usuario según el ID consultado.
@@ -78,11 +78,22 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ### 🟢 Caso 2: Editar un servicio
 
-<img src="https://github.com/user-attachments/assets/1f60599a-5981-490a-b417-1d226ef15611" alt="Crear servicio" width="500"/>
+<img src="https://github.com/user-attachments/assets/453e3532-f9ca-4ea1-b290-831120fee7bd" alt="Crear servicio" width="500"/>
 
-* **Entrada:** nombre, precio, zona de atención, descripción, imagen, categoría, ID del prestador
-* **Resultado esperado:** 200 OK
+* **Entrada:** nombre, precio actualizado, zona de atención, categoría, descripción, foto  
+* **Resultado esperado:**  Servicio actualizado correctamente con el nuevo precio.
 * **Resultado obtenido:** ✅ 200 OK
-* **Observación:** El servicio fue creado correctamente y quedó asociado al prestador correspondiente. Se validaron todos los campos obligatorios.
+* **Observación:**  
+El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion`, `categoria`, `foto`, `descripcion`). Otros datos como `id`, `prestador` o `resenas` no deben enviarse.
 
+---
+
+### 🟢 Caso 3: Eliminar un servicio
+
+<img src="https://github.com/user-attachments/assets/1d24f03b-bd30-49a0-96e0-379ac918b8c3" alt="Crear servicio" width="500"/>
+
+* **Entrada:** ID del servicio a eliminar (`/api/servicios/eliminar/{id}`)
+* **Resultado esperado:**  204 sin contenido y el servicio con ID 4 es eliminado correctamente del sistema.
+* **Resultado obtenido:** ✅ 204 No Content
+* **Observación:** El servicio fue eliminado correctamente. La respuesta '204' confirma la eliminación sin necesidad de retornar contenido. 
 ---
