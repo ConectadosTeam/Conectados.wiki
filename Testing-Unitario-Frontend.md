@@ -1,0 +1,88 @@
+# Tests Unitario - Frontend 
+
+Este documento describe las pruebas automatizadas realizadas con **Jest + React Testing Library** en la aplicación **Conectados**.
+
+---
+
+## Índice
+
+- [Componentes](#componentes)
+  - [AvailabilityCalendar](#availabilitycalendartestjsx)
+  - [CategoryList](#categorylisttestjsx)
+  - [ConfirmationModal](#confirmationmodaltestjsx)
+  - [Footer](#footertestjsx)
+  - [Header](#headertestjsx)
+  - [SearchBar](#searchbartestjsx)
+  - [ServiceCard](#servicecardtestjsx)
+  - [TestimonialCard](#testimonialcardtestjsx)
+- [Contextos](#contextos)
+  - [AuthContext](#authcontexttestjsx)
+- [Páginas](#páginas)
+  - [CreateServicePage](#createservicepagetestjsx)
+  - [EditServicePage](#editservicepagetestjsx)
+
+---
+
+## Componentes
+
+### `AvailabilityCalendar.test.jsx`
+- **Renderiza días de la semana:** Verifica que se muestren correctamente los nombres de los días.
+- **Días disponibles:** Muestra "Sí" para los días incluidos en `availability`.
+- **Días no disponibles:** Muestra "No" para los días restantes.
+- **Nota informativa:** Se muestra el horario habitual.
+
+### `CategoryList.test.jsx`
+- **Renderizado:** Íconos, nombres y estructura visual correcta.
+- **URLs:** Cada categoría debe apuntar a `/search?category=slug`.
+
+### `ConfirmationModal.test.jsx`
+- **Texto dinámico:** Renderiza título, mensaje y botones.
+- **Acciones:** Ejecuta `onConfirm` y `onCancel` correctamente.
+- **Estilo destructivo:** Cambia estilo si `isDestructive` es `true`.
+
+### `Footer.test.jsx`
+- **Secciones:** Contiene "Conectados", "Enlaces" y "Contacto".
+- **Links:** Enlaces funcionales a inicio, búsqueda y registro.
+- **Año dinámico:** Se actualiza automáticamente.
+
+### `Header.test.jsx`
+- **Navegación condicional:** Muestra opciones según sesión.
+- **Logout:** Ejecuta `logout` y redirige.
+- **Menú móvil:** Funciona correctamente en dispositivos pequeños.
+
+### `SearchBar.test.jsx`
+- **Renderizado básico:** Input + botón.
+- **Interacción:** Cambio en input y envío con navegación.
+
+### `ServiceCard.test.jsx`
+- **Contenido:** Muestra título, categoría, descripción y precio.
+- **Navegación:** Enlace hacia la vista del servicio.
+- **Fallback de imágenes:** Usa placeholder si faltan.
+
+### `TestimonialCard.test.jsx`
+- **Datos visibles:** Nombre, comentario y servicio.
+- **Estrellas:** Renderiza 5, coloreadas según `rating`.
+- **Imagen del usuario:** Placeholder si no hay.
+
+---
+
+## Contextos
+
+### `AuthContext.test.jsx`
+- **Estado inicial:** Sin usuario si no hay nada en `localStorage`.
+- **Login/Register:** Guardan usuario en contexto y `localStorage`.
+- **Logout:** Limpia usuario y borra datos guardados.
+
+---
+
+## Páginas
+
+### `CreateServicePage.test.jsx`
+- **Autorización:** Redirige si el usuario no está autenticado o no es profesional.
+- **Validación:** Muestra errores si el formulario está incompleto.
+- **Creación:** Agrega un nuevo servicio y redirige a `/pro-dashboard`.
+
+### `EditServicePage.test.jsx`
+- **Acceso restringido:** Redirige si el usuario no es dueño del servicio.
+- **Carga previa:** Muestra los datos cargados para edición.
+- **Validación y edición:** Muestra errores y simula actualización con éxito.
