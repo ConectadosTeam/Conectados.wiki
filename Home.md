@@ -18,7 +18,8 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 
 ## Estrategia de Pruebas
 
-- [Estrategia de Pruebas →](https://github.com/ConectadosTeam/Conectados/wiki/Estrategia-de-pruebas)
+- [Testing Funcional Manual →](https://github.com/ConectadosTeam/Conectados/wiki/Estrategia-de-pruebas)
+- [Testing Unitario →](https://github.com/ConectadosTeam/Conectados/wiki/Estrategia-de-pruebas)
 
 ### Supuestos y Dependencias
 
