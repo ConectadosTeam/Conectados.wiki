@@ -40,22 +40,6 @@ Posteriormente, una vez completado el servicio, el prestador puede **visualizar 
 De este modo, el flujo del prestador abarca un ciclo completo: desde la creación de su cuenta, la publicación de servicios y la atención de citas, hasta la evaluación de su desempeño. Todo esto gestionado desde una única interfaz pensada para facilitar la autonomía y organización del profesional.
 
 
-## Requerimientos Funcionales Implementados
-
-A continuación se presentan los requerimientos funcionales que respaldan los flujos anteriores. Aunque algunos aún requieren integración con otros módulos para estar completamente validados, se ha cumplido con el flujo principal descrito considerando los siguientes requerimientos.
-
-- [RFN-01 – Registro de usuarios y selección de rol](#requerimiento-1)  
-- [RFN-02 – Creación y publicación de servicios ofrecidos](#requerimiento-2)  
-- [RFN-03 – Búsqueda de servicios con filtros](#requerimiento-3)  
-- [RFN-04 – Visualización detallada de un servicio seleccionado](#requerimiento-4)  
-- [RFN-05 – Agendamiento de servicios (citas)](#requerimiento-5)  
-- [RFN-06 – Panel personal del usuario Buscador](#requerimiento-6)  
-- [RFN-07 – Panel personal del usuario Prestador](#requerimiento-7)
-
-
-
-
-
 ##  Requerimientos Funcionales Implementados (Entrega 1)
 
 Los siguientes requerimientos fueron implementados total o parcialmente como parte de los flujos funcionales ya operativos:
