@@ -6,7 +6,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ## 1. Pruebas sobre la entidad **Usuario**
 
-###  Caso 1: Registrar **usuario BUSCADOR**
+###  Caso 1: Registrar **usuario BUSCADOR** (Exitoso)
 
 <img src="https://github.com/user-attachments/assets/ce35bb9f-37d9-4750-819f-786736663821" alt="Registro Buscador" width="500"/>
 
@@ -18,7 +18,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ---
 
-###  Caso 2: Registrar **usuario PRESTADOR**
+###  Caso 2: Registrar **usuario PRESTADOR** (Exitoso)
 
 <img src="https://github.com/user-attachments/assets/95f609e2-bf77-41e6-a410-56e89d083a64" alt="Registro Prestador" width="500"/>
 
@@ -30,7 +30,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ---
 
-###  Caso 3: Intento de registro con **correo duplicado**
+###  Caso 3: Intento de registro con **correo duplicado** (Falla peor se soluciona)
 
 <img src="https://github.com/user-attachments/assets/37302f66-b34c-4a3a-9130-baf4203da0f0" alt="Error correo duplicado" width="500"/>
 
@@ -98,7 +98,7 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 
 ###  Caso 4: Obtener Servicio por su **ID**
 
-<img src="![image](https://github.com/user-attachments/assets/a202d441-5c87-489f-baa9-7dd96dd9ee6b)" alt="Crear servicio" width="500"/>
+<img src="https://github.com/user-attachments/assets/a202d441-5c87-489f-baa9-7dd96dd9ee6b" alt="Crear servicio" width="500"/>
 
 * **Entrada:** ID del servicio (`/api/servicios/{ID}`)
 * **Resultado esperado:** 200 OK con el detalle completo del servicio solicitado
