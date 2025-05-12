@@ -79,3 +79,17 @@ Pruebas Unitarias que fueron actualizadas tras el primer ciclo de ejecución:
 | `CitaServicesImplTest.actualizarEstadosDeCitas_deberiaActualizarPendientesACompletadas` (antes de corrección) | `The method findByEstado(String) is undefined for the type CitaRepository` | No existía el método `findByEstado` en `CitaRepository`. | Se creó correctamente `List<Cita> findByEstado(String estado)` en `CitaRepository`. |
 | `ServicioServicesImplTest.crearServicio_categoriaNoValida_deberiaLanzarExcepcion` | Falla de validación | Categorías válidas fueron agregadas después de escribir los tests, por lo que había tests que no respetaban el set de categorías permitido. | Se actualizaron los tests para usar solo categorías válidas (`"Educación"`, `"Deporte"`, etc.). |
 
+## Notas Importantes sobre Testing Backend
+
+- **Alineación con cambios en el código**: Cada vez que se modifique la lógica de negocio (por ejemplo, validaciones de categorías, reglas de citas o de reseñas), se deben **actualizar o crear nuevos tests** que cubran los nuevos escenarios.
+  
+- **Mockeo obligatorio de dependencias**: Toda clase de servicio (`ServiceImpl`) que use repositorios (`Repository`) u otros servicios debe asegurarse de **mockear sus dependencias** en los tests. Esto evita errores de NullPointerException.
+
+- **Cobertura de escenarios negativos**: Se recomienda agregar siempre pruebas no solo de casos exitosos, sino también de:
+  - Casos donde no se encuentran entidades.
+  - Casos donde se producen excepciones.
+
+- **Nomenclatura de métodos de test**: Mantener siempre el esquema MDE;
+Method_Do?_Expect.
+
+
