@@ -6,7 +6,7 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 ## Requrimientos 
 
 - [Requerimientos Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos)
-- [Requerimientos No Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos)
+- [Requerimientos No Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos-No-Funcionales)
 
 ## Trabajo Realizado
 
