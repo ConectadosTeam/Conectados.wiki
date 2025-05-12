@@ -22,7 +22,7 @@ Asignando una prueba de éxito en cada caso y de fallo (donde el sistema control
 
 **Para ResenaServicesImpl**
 | Nombre del Test | Qué valida |
-|--------|----------------|-----------|
+|--------|----------------|
 |crearResena_validInputs_deberiaCrearResena | Crea una reseña correctamente con datos válidos. |
 | crearResena_entidadRelacionadaNoEncontrada_deberiaLanzarExcepcion | Lanza excepción si falta una entidad relacionada (servicio o usuario). |
 | crearResena_repetidaParaCita_deberiaLanzarExcepcion | Lanza excepción si ya existe una reseña para la misma cita. |
