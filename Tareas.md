@@ -1,4 +1,4 @@
-Tareas de jira con los story points asignados
+Tareas asignadas en jira
 
 ![image](https://github.com/user-attachments/assets/a29c8121-ad85-4e77-93e2-261c6b548ce6)
 
