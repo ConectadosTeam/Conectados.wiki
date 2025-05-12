@@ -1,4 +1,4 @@
-## Flujo de Acciones y Requerimientos Implementados
+# Flujo de Acciones y Requerimientos Implementados
 
 Durante el desarrollo de la aplicación **Conectados** en la entrega 1, se abordaron flujos de interacción completos tanto para usuarios con rol **Buscador** como para usuarios con rol **Prestador**, permitiendo validar y avanzar en funcionalidades clave de la plataforma. A continuación, se detallan los flujos implementados y los requerimientos funcionales involucrados:
 
