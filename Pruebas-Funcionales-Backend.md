@@ -49,7 +49,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ---
 
-### 🟢 Caso 4: Obtener usuario por su **ID**
+### 🟢 Caso 4: Obtener Usuario por su **ID**
 
 <img src="https://github.com/user-attachments/assets/3eae9b69-dc23-4b75-a900-4d8a7e9c4099" alt="Obtener Usuario" width="500"/>
 
@@ -97,3 +97,55 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Resultado obtenido:** ✅ 204 No Content
 * **Observación:** El servicio fue eliminado correctamente. La respuesta '204' confirma la eliminación sin necesidad de retornar contenido. 
 ---
+
+### 🟢 Caso 4: Obtener Servicio por su **ID**
+
+<img src="![image](https://github.com/user-attachments/assets/a202d441-5c87-489f-baa9-7dd96dd9ee6b)" alt="Crear servicio" width="500"/>
+
+* **Entrada:** ID del servicio (`/api/servicios/{ID}`)
+* **Resultado esperado:** 200 OK con el detalle completo del servicio solicitado
+* **Resultado obtenido:** ✅ 200 OK
+* **Observación:** Se obtuvo correctamente el servicio con todos sus atributos. La imagen se devuelve en formato `base64` como string en el campo `foto`.
+
+---
+
+### 🟢 Caso 4: Obtener Servicio por su **ID**
+
+<img src="https://github.com/user-attachments/assets/a202d441-5c87-489f-baa9-7dd96dd9ee6b" alt="Crear servicio" width="500"/>
+
+* **Entrada:** ID del servicio (`/api/servicios/{ID}`)
+* **Resultado esperado:** 200 OK con el detalle completo del servicio solicitado
+* **Resultado obtenido:** ✅ 200 OK
+* **Observación:** Se obtuvo correctamente el servicio con todos sus atributos. La imagen se devuelve en formato `base64` como string en el campo `foto`.
+
+---
+
+### 🟢 Caso 4: Obtener Servicio por el **ID** del Usuario *PRESTADOR*
+
+<img src="https://github.com/user-attachments/assets/dc1ab4aa-8c1e-449e-b40b-1f0aad434388" alt="Crear servicio" width="500"/>
+
+* **Entrada:** ID del prestador (`/api/servicios/prestador/{ID}`)
+* **Resultado esperado:** 200 OK con listado de servicios asociados al prestador
+* **Resultado obtenido:** ✅ 200 OK
+* **Observación:** Se recuperaron correctamente los servicios registrados por el prestador con ID 2. En este caso, el servicio listado incluye imagen en formato `base64`.
+
+---
+Aquí tienes la sección para la entidad **Reseña**, documentando el caso de creación:
+
+
+## 3. Pruebas sobre la entidad **Reseña**
+
+### 🟢 Caso 1: Crear una reseña
+
+<img src="https://github.com/user-attachments/assets/883ccdca-030e-4678-bd36-8c903622db8b" alt="Crear reseña" width="500"/>
+
+* **Entrada:** comentario, fecha, valoración, ID del buscador, ID del prestador, ID del servicio
+* **Resultado esperado:** 200 OK con los datos de la reseña recién creada
+* **Resultado obtenido:** ✅ 200 OK
+* **Observación:** La reseña fue registrada exitosamente y quedó asociada correctamente al buscador, prestador y servicio indicados. El nombre del buscador también fue devuelto en la respuesta para referencia.
+
+---
+
+
+
+
