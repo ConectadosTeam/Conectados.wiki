@@ -23,15 +23,15 @@ Asignando una prueba de éxito en cada caso y de fallo (donde el sistema control
 **Para ResenaServicesImpl**
 | Nombre del Test | Qué valida |
 |--------|----------------|-----------|
- crearResena_validInputs_deberiaCrearResena | Crea una reseña correctamente con datos válidos. |
- | crearResena_entidadRelacionadaNoEncontrada_deberiaLanzarExcepcion | Lanza excepción si falta una entidad relacionada (servicio o usuario). |
- | crearResena_repetidaParaCita_deberiaLanzarExcepcion | Lanza excepción si ya existe una reseña para la misma cita. |
- | obtenerResenaPorId_existente_deberiaRetornarResena | Obtiene una reseña existente por su ID. |
- | obtenerResenaPorId_inexistente_deberiaRetornarNull | Retorna `null` si la reseña no existe. |
- | obtenerTodasLasResenas_peticion_deberiaListarResenas | Lista todas las reseñas. |
- | obtenerResenasPorServicio_peticion_deberiaListarResenas | Lista reseñas asociadas a un servicio específico. |
- | actualizarResena_existente_deberiaActualizarCampos | Actualiza los campos de una reseña existente. |
- | eliminarResena_peticion_deberiaEliminarResena | Elimina una reseña existente por ID.|
+|crearResena_validInputs_deberiaCrearResena | Crea una reseña correctamente con datos válidos. |
+| crearResena_entidadRelacionadaNoEncontrada_deberiaLanzarExcepcion | Lanza excepción si falta una entidad relacionada (servicio o usuario). |
+| crearResena_repetidaParaCita_deberiaLanzarExcepcion | Lanza excepción si ya existe una reseña para la misma cita. |
+| obtenerResenaPorId_existente_deberiaRetornarResena | Obtiene una reseña existente por su ID. |
+| obtenerResenaPorId_inexistente_deberiaRetornarNull | Retorna `null` si la reseña no existe. |
+| obtenerTodasLasResenas_peticion_deberiaListarResenas | Lista todas las reseñas. |
+| obtenerResenasPorServicio_peticion_deberiaListarResenas | Lista reseñas asociadas a un servicio específico. |
+| actualizarResena_existente_deberiaActualizarCampos | Actualiza los campos de una reseña existente. |
+| eliminarResena_peticion_deberiaEliminarResena | Elimina una reseña existente por ID.|
 
 **Para ResenaServicesImpl**
 | Nombre de test | Qué valida |
