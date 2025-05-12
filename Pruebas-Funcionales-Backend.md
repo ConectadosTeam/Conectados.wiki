@@ -130,7 +130,6 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Observación:** Se recuperaron correctamente los servicios registrados por el prestador con ID 2. En este caso, el servicio listado incluye imagen en formato `base64`.
 
 ---
-Aquí tienes la sección para la entidad **Reseña**, documentando el caso de creación:
 
 
 ## 3. Pruebas sobre la entidad **Reseña**
