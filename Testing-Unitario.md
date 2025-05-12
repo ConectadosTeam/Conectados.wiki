@@ -5,6 +5,13 @@ Con esto, se testean los métodos de:
 * ServicioServicesImpl
 * UsuarioServicesImpl
 
+**Frameworks usados**
+* JUnit 5 para testing.
+* Mockito para crear mocks en testing.
+
+**Cobertura esperada**
+Asegurar que los servicios manejen correctamente la lógica de negocio, validaciones, actualizaciones y excepciones.
+
 Asignando una prueba de éxito en cada caso y de fallo (donde el sistema controladamente debiese enviar una excepción).
 
 **Para CitaServicesImpl:**
@@ -60,3 +67,14 @@ Asignando una prueba de éxito en cada caso y de fallo (donde el sistema control
 | login_contrasenaIncorrecta_deberiaFallarf() | Login fallido cuando la contraseña es incorrecta, aunque el correo exista. |
 | eliminarUsuario_deberiaEliminarUsuario() | Eliminar correctamente un usuario dado su ID. |
 | listarUsuarios_deberiaRetornarUsuarios() | Listar correctamente todos los usuarios registrados. |
+
+Pruebas Unitarias que fueron actualizadas tras el primer ciclo de ejecución:
+## 🧠 Historial de Errores Detectados y Soluciones
+
+| Prueba que fallaba | Error detectado | Causa raíz | Solución aplicada |
+|:------------------|:---------------|:-----------|:------------------|
+| `ServicioServicesImplTest.crearServicio_validAtributos_deberiaGuardarServicio` | `NullPointerException` | No se estaba mockeando `usuarioRepository`, que es necesario para validar si el prestador existe. | Se agregó `@Mock UsuarioRepository` y el mock `when(usuarioRepository.findById(...))`. |
+| `CitaServicesImplTest.actualizarEstadosDeCitas_deberiaActualizarPendientesACompletadas` (inicialmente) | `The method actualizarEstadosDeCitas() is undefined for the type CitaServices` | Faltaba declarar el método `actualizarEstadosDeCitas()` en la interfaz `CitaServices`. | Se agregó el método en `CitaServices.java`. |
+| `CitaServicesImplTest.actualizarEstadosDeCitas_deberiaActualizarPendientesACompletadas` (antes de corrección) | `The method findByEstado(String) is undefined for the type CitaRepository` | No existía el método `findByEstado` en `CitaRepository`. | Se creó correctamente `List<Cita> findByEstado(String estado)` en `CitaRepository`. |
+| `ServicioServicesImplTest.crearServicio_categoriaNoValida_deberiaLanzarExcepcion` | Falla de validación | Categorías válidas fueron agregadas después de escribir los tests, por lo que había tests que no respetaban el set de categorías permitido. | Se actualizaron los tests para usar solo categorías válidas (`"Educación"`, `"Deporte"`, etc.). |
+
