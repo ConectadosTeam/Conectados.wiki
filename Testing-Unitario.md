@@ -1,9 +1,10 @@
 Los tests unitarios para el backend se separaron por entidad en el backend. Actualmente se cuenta con un usuario (de tipo BUSCADOR o PRESTADOR) que puede contratar u ofrecer sus servicios (actividad que ofrece) mediante un acuerdo de horarios en una cita (que relaciona al BUSCADOR con el PRESTADOR y una instancia de tiempo) y luego del servicio puede emplear una reseña (es una reseña por cita agendada, si el BUSCADOR posteriormente tiene otra cita con un mismo PRESTADOR, este puede dejar otra reseña asociada a esa cita)
 Con esto, se testean los métodos de:
--CitaServicesImpl
--ResenaServicesImpl
--ServicioServicesImpl
--UsuarioServicesImpl
+* CitaServicesImpl
+* ResenaServicesImpl
+* ServicioServicesImpl
+* UsuarioServicesImpl
+
 Asignando una prueba de éxito en cada caso y de fallo (donde el sistema controladamente debiese enviar una excepción).
 
 Para CitaServicesImpl:
