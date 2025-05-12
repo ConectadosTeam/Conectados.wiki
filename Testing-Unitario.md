@@ -69,7 +69,8 @@ Asignando una prueba de éxito en cada caso y de fallo (donde el sistema control
 | listarUsuarios_deberiaRetornarUsuarios() | Listar correctamente todos los usuarios registrados. |
 
 Pruebas Unitarias que fueron actualizadas tras el primer ciclo de ejecución:
-## 🧠 Historial de Errores Detectados y Soluciones
+
+## Historial de Errores Detectados y Soluciones
 
 | Prueba que fallaba | Error detectado | Causa raíz | Solución aplicada |
 |:------------------|:---------------|:-----------|:------------------|
