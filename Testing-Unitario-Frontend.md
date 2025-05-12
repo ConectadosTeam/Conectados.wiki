@@ -153,3 +153,86 @@ npm test -- --coverage
 ### `UserDashboard.test.jsx`
 - **Tabs:** Muestra próximas, historial y canceladas.
 - **Acciones:** Cancela o reprograma una reserva con formularios y validación.
+
+
+## Errores de Testing y Soluciones Aplicadas
+
+### Página: `HomePage.test.jsx`
+
+#### ⚠️ Problemas Detectados
+
+1. **Advertencia de `act` obsoleto**  
+   - **Mensaje:** `ReactDOMTestUtils.act is deprecated...`
+   - **Causa:** `@testing-library/react` internamente usa `react-dom/test-utils` si no se provee `React.act` correctamente.
+   - **Solución:** Aceptar la advertencia por ahora, o actualizar manualmente los tests usando `import { act } from 'react'` si fuese necesario. No bloquea ejecución.
+
+2. **Error en `renderiza al menos un servicio destacado`**  
+   - **Mensaje:** `Unable to find an element with the text: Electricista certificado`
+   - **Causa:** No existe un servicio con ese título en `mockData`.
+   - **Solución aplicada:**
+     ```js
+     expect(screen.getByText("Instalación eléctrica completa")).toBeInTheDocument();
+     ```
+
+3. **Error en `renderiza al menos un testimonio`**
+   - **Mensaje:** `Unable to find an element with the text: Laura`
+   - **Causa:** Ningún testimonio tiene ese nombre.
+   - **Solución aplicada:**
+     ```js
+     expect(screen.getByText("Sofía López")).toBeInTheDocument();
+     expect(screen.getByText(/excelente servicio/i)).toBeInTheDocument();
+     ```
+
+---
+
+### Página: `Header.test.jsx`
+
+#### ⚠️ Problemas Detectados
+
+1. **Error por múltiples elementos con texto 'Iniciar Sesión'**
+   - **Mensaje:** `Found multiple elements with the text: Iniciar Sesión`
+   - **Causa:** El texto aparece dos veces (versión móvil y escritorio).
+   - **Solución aplicada:**
+     ```js
+     const loginLinks = screen.getAllByText("Iniciar Sesión");
+     expect(loginLinks.length).toBeGreaterThan(0);
+     ```
+     o bien buscar por `href` o `data-testid`.
+
+---
+
+### Página: `EditServicePage.test.jsx`
+
+#### ❌ Error de rol "form" no encontrado
+
+- **Mensaje:** `Unable to find an accessible element with the role "form"`
+- **Causa:** HTML `<form>` no tiene automáticamente el rol "form" para ARIA, por lo tanto `getByRole("form")` no lo encuentra.
+- **Solución aplicada:**
+  - Se agregó `aria-label` al `<form>` en `EditServicePage.jsx`:
+    ```jsx
+    <form aria-label="Formulario de edición de servicio" className="p-6 space-y-6">
+    ```
+  - Y el test fue actualizado a:
+    ```js
+    fireEvent.submit(screen.getByLabelText("Formulario de edición de servicio"));
+    ```
+
+---
+
+### Página: `ServiceCard.test.jsx`
+
+#### ⚠️ Problemas Detectados
+
+1. **Advertencia por uso de `act` obsoleto**  
+   - **Mensaje:** `ReactDOMTestUtils.act is deprecated...`
+   - **Solución aplicada:** ignorada por ahora ya que no bloquea ejecución.
+
+2. **Error: `act is not defined`**
+   - **Causa:** Se intentó usar `act(...)` sin importarlo desde `react`.
+   - **Solución aplicada:**
+     ```js
+     import { act } from 'react';
+     ```
+     o envolver correctamente las llamadas asincrónicas en `await act(async () => { ... })` si es necesario.
+
+
