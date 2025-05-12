@@ -65,12 +65,3 @@ Los siguientes requerimientos **no se abordaron en esta entrega** y están pendi
 
 
 
-
-##  Observaciones
-
-- La implementación se realizó de manera modular, permitiendo el avance paralelo e independiente del frontend y backend.
-- Se utilizaron ramas y control de versiones en GitHub, manteniendo un flujo de trabajo claro y organizado.
-- Algunas funcionalidades avanzadas (como reseñas completas, validación cruzada, y notificaciones en tiempo real) están en desarrollo o pendientes de integración en próximas entregas.
-
-
-
