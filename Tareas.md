@@ -1,0 +1,1 @@
+las tareas de jira con los story points asignados
