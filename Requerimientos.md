@@ -1,6 +1,4 @@
-## Requerimientos Funcionales
-
-### • Requerimiento 1
+# • Requerimiento 1
 
 **ID:** RFN-01  
 **Nombre:** Registro de usuarios y selección de rol  
@@ -24,7 +22,7 @@ Una vez enviado el formulario, se habilitarán las funcionalidades correspondien
 
 
 
-### • Requerimiento 2
+# • Requerimiento 2
 
 **ID:** RFN-02  
 **Nombre:** Creación y publicación de servicios ofrecidos  
@@ -58,7 +56,7 @@ estén completos y validados.
 
 
 
-### • Requerimiento 3
+# • Requerimiento 3
 
 **ID:** RFN-03  
 **Nombre:** Búsqueda de servicios con filtros  
@@ -79,7 +77,7 @@ Los resultados se mostrarán en tiempo real o al hacer clic en el botón “Busc
 2. La zona de atención y la categoría deben seleccionarse desde una lista disponible en el sistema.
 
 
-### • Requerimiento 4
+# • Requerimiento 4
 
 **ID:** RFN-04  
 **Nombre:** Visualización detallada de un servicio seleccionado  
@@ -107,7 +105,7 @@ Esta vista mostrará todos los datos del servicio y del prestador que lo ofrece,
 1. Si hay muchas reseñas, la interfaz debe soportar scroll o paginación fluida.
 
 
-### • Requerimiento 5
+# • Requerimiento 5
 
 **ID:** RFN-05  
 **Nombre:** Agendamiento de servicios (citas) 
@@ -130,7 +128,7 @@ El sistema verificará que el horario esté libre antes de registrar la cita y n
 4. Solo servicios activos y prestadores habilitados pueden ser agendados.
 
 
-### • Requerimiento 6
+# • Requerimiento 6
 
 **ID:** RFN-06  
 **Nombre:** Panel personal del usuario Buscador  
@@ -158,7 +156,7 @@ El sistema deberá proporcionar a los usuarios con rol **"Buscador"** un panel p
  
 
 
-### • Requerimiento 7
+# • Requerimiento 7
 
 **ID:** RFN-07  
 **Nombre:** Panel personal del usuario Prestador  
@@ -183,7 +181,7 @@ El sistema deberá proporcionar a los usuarios con rol **"PRESTADOR"** un panel 
 1. Las citas pasadas no pueden ser editadas ni eliminadas, solo visualizadas como historial.
 
 
-### • Requerimiento 8
+# • Requerimiento 8
 
 **ID:** RFN-08  
 **Nombre:** Acceso al perfil del prestador  
@@ -210,7 +208,7 @@ El perfil también deberá permitir agendar un servicio o iniciar un chat.
 3. El perfil no puede ser accedido si el prestador ha sido suspendido o bloqueado por el sistema.  
 
 
-### • Requerimiento 9
+# • Requerimiento 9
 
 **ID:** RFN-09  
 **Nombre:** Notificaciones automáticas por eventos  
@@ -243,7 +241,7 @@ Las notificaciones deberán incluir al menos:
 3. Las notificaciones deben mostrarse en orden cronológico.
 
 
-### • Requerimiento 10
+# • Requerimiento 10
 
 **ID:** RFN-10  
 **Nombre:** Chat interno entre usuarios  
@@ -264,7 +262,7 @@ El historial de mensajes será accesible desde el panel personal.
 
 
 
-### • Requerimiento 11
+# • Requerimiento 11
 
 **ID:** RFN-11  
 **Nombre:** Calificación de servicios  
@@ -293,7 +291,7 @@ Las calificaciones serán visibles en desde el detalle del servicio del prestado
 2. El usuario no podrá modificar ni eliminar la calificación después de enviarla.
 
 
-### • Requerimiento 12
+# • Requerimiento 12
 
 **ID:** RFN-12  
 **Nombre:** Edición de perfil personal del usuario  
@@ -317,7 +315,7 @@ Los cambios se aplican de inmediato tras su validación.
 
 
 
-### • Requerimiento 13
+# • Requerimiento 13
 
 **ID:** RFN-13  
 **Nombre:** Panel de administración del sistema  
@@ -339,7 +337,7 @@ Toda acción deberá ser registrada para auditoría.
 
 
 
-### • Requerimiento 14
+# • Requerimiento 14
 
 **ID:** RFN-14  
 **Nombre:** Cambio de rol posterior al registro  
