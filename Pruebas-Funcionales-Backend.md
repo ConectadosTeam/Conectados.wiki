@@ -6,7 +6,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ## 1. Pruebas sobre la entidad **Usuario**
 
-###  Caso 1: Registro exitoso como **usuario BUSCADOR**
+###  Caso 1: Registrar **usuario BUSCADOR**
 
 <img src="https://github.com/user-attachments/assets/ce35bb9f-37d9-4750-819f-786736663821" alt="Registro Buscador" width="500"/>
 
@@ -18,7 +18,7 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ---
 
-###  Caso 2: Registro exitoso como **usuario PRESTADOR**
+###  Caso 2: Registrar **usuario PRESTADOR**
 
 <img src="https://github.com/user-attachments/assets/95f609e2-bf77-41e6-a410-56e89d083a64" alt="Registro Prestador" width="500"/>
 
@@ -61,8 +61,6 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 ---
 
 ## 2. Pruebas sobre la entidad **Servicio**
-
----
 
 ###  Caso 1: Crear un servicio
 
