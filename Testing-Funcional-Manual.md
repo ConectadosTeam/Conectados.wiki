@@ -5,6 +5,7 @@
 **Fecha:** 05/05/2025  
 **Objetivo del plan de pruebas:**
 Verificar que los componentes de la interfaz de usuario de la aplicación **Conectados App** funcionen correctamente según lo esperado desde la perspectiva del usuario final, validando su comportamiento, interacción y contenido visual básico en distintos contextos (desktop y móvil).
+
 **Componentes cubiertos:**
 - Header
 - Footer
