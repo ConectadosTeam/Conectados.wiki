@@ -1,6 +1,4 @@
-# Requerimientos No Funcionales 
-
-## ID: RNF-01  
+# ID: RNF-01  
 **Nombre:** Stack tecnológico obligatorio  
 **Prioridad:** Alta  
 **Justificación:** Este stack fue seleccionado por el equipo de desarrollo en base a su experiencia previa, disponibilidad de recursos, compatibilidad con las herramientas existentes y adecuación a los requisitos del sistema.  
@@ -14,7 +12,7 @@ El sistema deberá ser desarrollado utilizando los siguientes componentes tecnol
 Este stack será obligatorio para todos los módulos del sistema y deberá mantenerse uniforme durante todo el desarrollo.
 
 
-## ID: RNF-02  
+# ID: RNF-02  
 **Nombre:** Interfaz gráfica de usuario (GUI)  
 **Prioridad:** Alta  
 **Justificación:** Garantiza que los usuarios interactúen de forma visual e intuitiva con la plataforma, como se espera en aplicaciones web modernas.  
@@ -22,7 +20,7 @@ Este stack será obligatorio para todos los módulos del sistema y deberá mante
 La plataforma deberá proveer una interfaz gráfica de usuario (GUI) que permita a los usuarios buscadores, prestadores y administradores interactuar con las funcionalidades del sistema de forma visual e intuitiva, mediante botones, formularios y vistas navegables.
 
 
-## ID: RNF-03  
+# ID: RNF-03  
 **Nombre:** Despliegue en infraestructura en la nube  
 **Prioridad:** Alta  
 **Justificación:** Facilita el despliegue y gestión del sistema. Aporta flexibilidad, escalabilidad y estabilidad técnica.  
@@ -31,20 +29,37 @@ El sistema deberá ser desplegado y gestionado mediante infraestructura en la nu
 
 
 
-## ID: RNF-04  
+# ID: RNF-04  
 **Nombre:** Pruebas unitarias automatizadas  
 **Prioridad:** Alta  
-**Justificación:** Garantiza la calidad del software desde etapas tempranas del desarrollo, reduciendo errores en producción y facilitando el mantenimiento.  
+**Justificación:** Garantiza la calidad del software desde etapas tempranas del desarrollo, reduce errores en producción y facilita el mantenimiento y la refactorización segura del código.  
 **Descripción:**  
-El sistema deberá contar con cobertura básica de pruebas unitarias automatizadas para los componentes críticos del frontend y backend.
+El sistema deberá contar con cobertura básica de pruebas unitarias automatizadas tanto en el **backend** como en el **frontend** para los siguientes componentes:
 
-- En el frontend se utilizará el framework **Jest** para testear componentes, funciones y flujos clave.
-- En el backend se utilizará **JUnit 5** como framework de base, complementado con **Mockito** para la simulación de dependencias.
+- **Backend:** servicios, repositorios y controladores REST utilizando **JUnit 5** y **Mockito** para simulación de dependencias.
+- **Frontend:** componentes, funciones y flujos clave utilizando **Jest** como framework principal.
 
-Estas pruebas deberán ejecutarse automáticamente durante el proceso de validación o integración del sistema.
+Se espera alcanzar al menos un **70% de cobertura** en las clases críticas del sistema.  
+Estas pruebas deberán ejecutarse automáticamente como parte del proceso de integración continua (CI), en cada etapa de validación del código (build, push o pull request).
 
 
-## ID: RNF-05  
+# ID: RNF-04B  
+**Nombre:** Pruebas funcionales manuales  
+**Prioridad:** Alta  
+**Justificación:** Permite validar los principales flujos de uso del sistema desde una perspectiva de usuario final, garantizando que las funcionalidades desarrolladas cumplan con los requerimientos funcionales definidos. Complementa las pruebas automatizadas al detectar errores contextuales o de integración visual.  
+**Descripción:**  
+El sistema deberá ser sometido a **pruebas funcionales manuales** tanto en el **backend** como en el **frontend**, ejecutando escenarios representativos como:
+
+- Registro e inicio de sesión de usuarios
+- Creación, visualización y eliminación de servicios
+- Agendamiento, cancelación y evaluación de citas
+
+Estas pruebas deberán ser documentadas en listas de verificación o reportes que permitan su trazabilidad, y deberán repetirse en cada iteración o versión liberada del sistema.
+
+
+
+
+# ID: RNF-05  
 **Nombre:** Cifrado de contraseñas  
 **Prioridad:** Alta  
 **Justificación:** Protege información crítica del usuario. Es esencial para garantizar la seguridad del sistema ante posibles filtraciones.  
@@ -54,7 +69,7 @@ El sistema deberá almacenar todas las contraseñas de los usuarios utilizando u
 
 
 
-## ID: RNF-06  
+# ID: RNF-06  
 **Nombre:** Diseño responsive  
 **Prioridad:** Alta-Media  
 **Justificación:** Permite que usuarios desde cualquier dispositivo accedan cómodamente. Mejora el alcance y usabilidad.  
