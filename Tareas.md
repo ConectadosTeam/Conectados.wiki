@@ -1,8 +1,7 @@
 # Tareas asignadas en jira
 
-![image](https://github.com/user-attachments/assets/a29c8121-ad85-4e77-93e2-261c6b548ce6)
-
-![image](https://github.com/user-attachments/assets/972a0b59-89dd-4391-b94b-20b7b866e145)
+![Imagen 1](https://github.com/user-attachments/assets/f05b1fee-f4a8-4756-aee2-469eb53b5053)
+![imagen 2](https://github.com/user-attachments/assets/695953c7-d672-4f71-ac84-73a6db32cb1b)
 
 
 
