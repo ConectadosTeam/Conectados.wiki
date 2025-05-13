@@ -105,4 +105,3 @@ Esta sección se presenta respectiva estimación de esfuerzo en **Story Points**
 - **KAN-30: Vista para “Dejar reseña”** — `2`  
   Formulario de entrada de texto simple; bajo esfuerzo.
 
--
