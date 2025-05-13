@@ -30,15 +30,41 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 
 ---
 
-###  Caso 3: Intento de registro con **correo duplicado** (Falla peor se soluciona)
+###  Caso 3: Intento de registro con **correo duplicado** (Falla Corregida)
+
+<img src="https://github.com/user-attachments/assets/37302f66-b34c-4a3a-9130-baf4203da0f0" alt="Error correo duplicado" width="500"/>
+
+
 
 <img src="https://github.com/user-attachments/assets/37302f66-b34c-4a3a-9130-baf4203da0f0" alt="Error correo duplicado" width="500"/>
 
 * **Entrada:** correo ya registrado previamente
-* **Resultado esperado:**  409 Conflict
-* **Resultado obtenido (inicialmente):**  200 OK *(incorrecto – aceptó duplicado)*
-* **Corrección aplicada:** Se agregó validación de unicidad para el campo `correo`.
-* **Resultado actual:**  409 Conflict
+* **Resultado esperado:** `409 Conflict`
+* **Resultado obtenido (inicialmente):** `200 OK`
+* **Observación inicial:**
+  El sistema permitía crear múltiples usuarios con el mismo correo electrónico, lo cual representa una **violación del principio de unicidad** en la identificación de usuarios. Esto generaba inconsistencias y ambigüedad en el login, asignación de servicios, y trazabilidad de acciones del usuario.
+
+---
+
+### **Corrección aplicada**
+
+Se modificó la lógica dentro del método `registrarUsuario` del servicio correspondiente, agregando una validación explícita al inicio del proceso:
+
+```java
+Optional<Usuario> existente = usuarioRepository.findByCorreo(dto.getCorreo());
+if (existente.isPresent()) {
+    throw new RuntimeException("Ya existe una cuenta con este correo");
+}
+```
+
+Esta verificación consulta al repositorio (`usuarioRepository`) si ya existe un usuario con el mismo correo. En caso afirmativo, **lanza una excepción de forma inmediata**, impidiendo que continúe el registro y devolviendo un mensaje claro al cliente.
+
+> Esta solución asegura que **cada correo electrónico sea único** dentro del sistema, fortaleciendo la seguridad, consistencia de la base de datos y la integridad del modelo de usuarios.
+
+
+### Resultado final
+
+* **Resultado actual:** `409 Conflict`
 * **Mensaje devuelto:**
 
   ```json
@@ -46,8 +72,12 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
     "message": "Ya existe una cuenta con este correo"
   }
   ```
+* **Estado:** Corregido exitosamente. La verificación de unicidad quedó integrada dentro del flujo de negocio.
 
 ---
+
+¿Quieres que incorpore esta versión extendida directamente al documento Markdown de pruebas funcionales?
+
 
 ###  Caso 4: Obtener Usuario por su **ID**
 
