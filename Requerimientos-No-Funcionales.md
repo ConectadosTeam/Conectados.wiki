@@ -78,7 +78,7 @@ La plataforma deberá estar completamente optimizada para dispositivos móviles 
 
 
 
-## ID: RNF-07  
+# ID: RNF-07  
 **Nombre:** Validación inmediata en formularios  
 **Prioridad:** Media  
 **Justificación:** Ayuda a prevenir errores al momento de ingresar información, pero no bloquea el funcionamiento principal del sistema.  
@@ -86,7 +86,7 @@ La plataforma deberá estar completamente optimizada para dispositivos móviles 
 Los formularios del sistema deberán contar con **validación inmediata** y retroalimentación visual al momento de ingresar datos.
 
 
-## ID: RNF-08
+# ID: RNF-08
 **Nombre:** Acceso rápido a funcionalidades clave  
 **Prioridad:** Media  
 **Justificación:** Mejora la navegación y reduce fricciones, pero el sistema puede operar sin esta optimización inicial.  
@@ -94,7 +94,7 @@ Los formularios del sistema deberán contar con **validación inmediata** y retr
 Las acciones principales (buscar un servicio, publicar un servicio, agendar una cita) deberán requerir como máximo **tres clics** desde la pantalla de inicio.
 
 
-## ID: RNF-09 
+# ID: RNF-09 
 **Nombre:** Registro de acciones administrativas  
 **Prioridad:** Media-Baja  
 **Justificación:** Relevante para trazabilidad, pero no imprescindible en una primera versión operativa.  
