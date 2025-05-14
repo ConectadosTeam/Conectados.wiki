@@ -19,7 +19,7 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 
 ## Estrategia de Pruebas
 
-- [Testing Funcional Manual Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual)
+- [Testing Funcional Manual Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual-Frontend)
 - [Testing Unitario Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend)
 - [Testing Funcionales Manual Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Pruebas-Funcionales-Backend)
 - [Testing Unitario Backned →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Backend)
