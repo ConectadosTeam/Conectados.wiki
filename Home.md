@@ -9,6 +9,11 @@ El proyecto incluye una arquitectura basada en roles (buscador, prestador y admi
 
 El sistema fue construido utilizando React.js para el frontend, Spring Boot para el backend y MySQL como base de datos, con despliegue pensado en infraestructura en la nube (AWS). Su alcance contempla tanto la gestión de la oferta (por parte de prestadores) como la demanda de servicios (por parte de buscadores), sin integrar pagos electrónicos en esta etapa.  
 
+## Tecnologías y Arquitectura
+
+- [Tecnologías de aplicación](https://github.com/ConectadosTeam/Conectados/wiki/Tecnolog%C3%ADas-de-aplicaci%C3%B3n)
+- [Arquitectura del sistema](https://github.com/ConectadosTeam/Conectados/wiki/Arquitectura-del-sistema)
+
 ## Requrimientos 
 
 - [Requerimientos Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos)
