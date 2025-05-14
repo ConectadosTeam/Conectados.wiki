@@ -23,7 +23,6 @@ La arquitectura de conectados se basa en una estructura de tres capas.
 * Backend: Expone endpoints REST organizados por entidades. Realiza validaciones, lógica de negocio, acceso a datos.
 * Base de datos: Almacena inforamción persistente.
 
-[Volver a Introducción](./Introduccion)  
 
 
 
