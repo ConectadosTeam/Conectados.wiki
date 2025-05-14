@@ -1,6 +1,5 @@
 # Wiki del Proyecto – Conectados
 
-
 ## Resumen del proyecto
 
 Conectados es una plataforma web desarrollada con el objetivo de facilitar la conexión entre personas que ofrecen servicios a domicilio (como peluquería, electricidad, jardinería, entre otros) y quienes los necesitan. Su propósito es ofrecer un canal confiable, eficiente y seguro para agendar servicios, administrar citas y compartir experiencias mediante reseñas.
@@ -8,6 +7,15 @@ Conectados es una plataforma web desarrollada con el objetivo de facilitar la co
 El proyecto incluye una arquitectura basada en roles (buscador, prestador y administrador), y cuenta con funcionalidades clave como registro de usuarios, publicación de servicios, búsqueda con filtros, gestión de citas y sistema de calificaciones.
 
 El sistema fue construido utilizando React.js para el frontend, Spring Boot para el backend y MySQL como base de datos, con despliegue pensado en infraestructura en la nube (AWS). Su alcance contempla tanto la gestión de la oferta (por parte de prestadores) como la demanda de servicios (por parte de buscadores), sin integrar pagos electrónicos en esta etapa.  
+
+## Organización del Equipo
+El equipo está liderado por **Lorna Mella** (contacto: lorna.mella@sansano.usm.cl).
+
+El trabajo se organizó en dos subgrupos:
+
+- **Backend**: Lorna Mella, Rosario Bragante
+
+- **Frontend:** Ignacio Alfaro, Giovanni Mealla
 
 ## Tecnologías y Arquitectura
 
