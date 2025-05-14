@@ -1,5 +1,7 @@
 # Tests Unitario - Frontend 
 
+**13-05-2025: Tras finalizar las modificaciones de la entrega 1, queda pendiente completar los ajustes correspondientes en los casos de prueba.**
+
 Este documento describe las pruebas automatizadas realizadas con **Jest + React Testing Library** en la aplicación **Conectados**.
 
 ---
@@ -57,7 +59,7 @@ npm test -- --coverage
 ### Pruebas en páginas
 
 ```
-PASS src/pages/ServiceDetailPage.test.jsx
+src/pages/ServiceDetailPage.test.jsx
   ServiceDetailPage
     ✓ muestra el loader al inicio (203 ms)
     ✓ renderiza correctamente los datos del servicio (576 ms)
@@ -66,7 +68,7 @@ PASS src/pages/ServiceDetailPage.test.jsx
     ✓ muestra errores si no se elige fecha u hora (570 ms)
     ✓ permite agendar servicio y muestra modal de éxito (577 ms)
 
-PASS src/pages/ProProfilePage.test.jsx
+src/pages/ProProfilePage.test.jsx
   ProProfilePage
     ✓ muestra loader inicial (708 ms)
     ✓ renderiza los datos del profesional (566 ms)
@@ -75,7 +77,7 @@ PASS src/pages/ProProfilePage.test.jsx
     ✓ muestra mensaje si el profesional no existe (614 ms)
     ✓ muestra mensajes si no hay servicios ni reseñas (521 ms)
 
-PASS src/pages/EditServicePage.test.jsx
+src/pages/EditServicePage.test.jsx
   EditServicePage
     ✓ redirige si el usuario no está logueado (35 ms)
     ✓ redirige si el usuario no es profesional (3 ms)
@@ -85,7 +87,7 @@ PASS src/pages/EditServicePage.test.jsx
     ✓ muestra errores si el formulario está incompleto (63 ms)
     ✓ actualiza el servicio y redirige (1135 ms)
 
-PASS src/pages/CreateServicePage.test.jsx
+src/pages/CreateServicePage.test.jsx
   CreateServicePage
     ✓ redirecciona si no hay usuario (37 ms)
     ✓ redirecciona si el usuario no es profesional (2 ms)
@@ -93,7 +95,7 @@ PASS src/pages/CreateServicePage.test.jsx
     ✓ muestra errores si se envía el formulario vacío (84 ms)
     ✓ envía el formulario y redirige al dashboard (1148 ms)
 
-PASS src/pages/RegisterPage.test.jsx
+src/pages/RegisterPage.test.jsx
   Página de Registro (RegisterPage)
     ✓ renderiza el formulario completo (120 ms)
     ✓ muestra error si las contraseñas no coinciden al intentar enviar (92 ms)
@@ -107,7 +109,7 @@ PASS src/pages/RegisterPage.test.jsx
     ✓ registra correctamente y redirige al dashboard después de aceptar los términos (160 ms)
     ✓ muestra error y NO registra si los términos no están aceptados (70 ms)
 
-PASS src/pages/RegisterProPage.test.jsx
+src/pages/RegisterProPage.test.jsx
   RegisterProPage
     ✓ renderiza todos los campos (124 ms)
     ✓ muestra error si contraseñas no coinciden (106 ms)
@@ -115,7 +117,7 @@ PASS src/pages/RegisterProPage.test.jsx
     ✓ muestra error si el email ya está registrado (216 ms)
     ✓ registra correctamente y redirige a /pro-dashboard (153 ms)
 
-PASS src/pages/HomePage.test.jsx
+src/pages/HomePage.test.jsx
   HomePage
     ✓ renderiza el título y el texto principal (134 ms)
     ✓ renderiza el botón 'Buscar Servicios' y 'Ofrecer mis Servicios' (173 ms)
@@ -125,7 +127,7 @@ PASS src/pages/HomePage.test.jsx
     ✓ renderiza al menos un testimonio (25 ms)
     ✓ renderiza sección CTA para profesionales (84 ms)
 
-PASS src/pages/SearchPage.test.jsx
+src/pages/SearchPage.test.jsx
   SearchPage
     ✓ renderiza el título y barra de búsqueda (50 ms)
     ✓ muestra servicios filtrados por término de búsqueda (48 ms)
@@ -134,7 +136,7 @@ PASS src/pages/SearchPage.test.jsx
     ✓ muestra mensaje cuando no hay resultados (32 ms)
     ✓ restablece los filtros al hacer clic en 'Limpiar filtros' (86 ms)
 
-PASS src/pages/ProDashboard.test.jsx
+src/pages/ProDashboard.test.jsx
   ProDashboard
     ✓ redirige a /login si no hay usuario (49 ms)
     ✓ redirige a /user-dashboard si no es profesional (2 ms)
@@ -143,7 +145,7 @@ PASS src/pages/ProDashboard.test.jsx
     ✓ muestra modal de confirmación al eliminar un servicio (16 ms)
     ✓ elimina un servicio al confirmar desde el modal (22 ms)
 
-PASS src/pages/LoginPage.test.jsx
+src/pages/LoginPage.test.jsx
   LoginPage
     ✓ renderiza el formulario y enlaces (141 ms)
     ✓ muestra error si las credenciales son incorrectas (36 ms)
@@ -154,7 +156,7 @@ PASS src/pages/LoginPage.test.jsx
 ### Pruebas en Contextos:
 
 ```
-PASS src/context/AuthContext.test.jsx
+src/context/AuthContext.test.jsx
   AuthContext
     ✓ carga usuario desde localStorage si existe (18 ms)
     ✓ login guarda usuario en estado y localStorage (25 ms)
@@ -165,12 +167,12 @@ PASS src/context/AuthContext.test.jsx
 ### Pruebas en Componentes:
 
 ```
-PASS src/components/CategoryList.test.jsx
+src/components/CategoryList.test.jsx
   CategoryList
     ✓ renderiza todas las categorías (38 ms)
     ✓ cada categoría tiene un enlace correcto (213 ms)
 
-PASS src/components/ConfirmationModal.test.jsx
+src/components/ConfirmationModal.test.jsx
   ConfirmationModal
     ✓ renderiza el título y el mensaje (24 ms)
     ✓ muestra botones con los textos personalizados (6 ms)
@@ -180,7 +182,7 @@ PASS src/components/ConfirmationModal.test.jsx
     ✓ botón Confirmar tiene clase destructiva si isDestructive es true (5 ms)
     ✓ botón Confirmar tiene clase segura si isDestructive es false (4 ms)
 
-PASS src/components/Footer.test.jsx
+src/components/Footer.test.jsx
   Footer
     ✓ renderiza el nombre del sitio y descripción (42 ms)
     ✓ renderiza los títulos de secciones (11 ms)
@@ -188,7 +190,7 @@ PASS src/components/Footer.test.jsx
     ✓ renderiza la información de contacto (10 ms)
     ✓ renderiza el año actual en el copyright (8 ms)
 
-PASS src/components/Header.test.jsx
+src/components/Header.test.jsx
   Header
     ✓ muestra enlaces de login y registro si no hay usuario (35 ms)
     ✓ muestra 'Mi Panel' y 'Cerrar Sesión' si el usuario está logueado (7 ms)
@@ -196,14 +198,14 @@ PASS src/components/Header.test.jsx
     ✓ al hacer clic en Cerrar Sesión se ejecuta logout y redirige (7 ms)
     ✓ abre y cierra el menú móvil al hacer clic en el botón (37 ms)
 
-PASS src/components/SearchBar.test.jsx
+src/components/SearchBar.test.jsx
   SearchBar
     ✓ renderiza el título, categoría y nombre del proveedor (53 ms)
     ✓ actualiza el valor del input cuando se escribe (7 ms)
     ✓ navega a la ruta de búsqueda al enviar el formulario (6 ms)
     ✓ aplica la clase adicional pasada por props (3 ms)
 
-PASS src/components/AvailabilityCalendar.test.jsx
+src/components/AvailabilityCalendar.test.jsx
   AvailabilityCalendar
     ✓ renderiza el título correctamente (25 ms)
     ✓ renderiza todos los días de la semana (10 ms)
@@ -211,7 +213,7 @@ PASS src/components/AvailabilityCalendar.test.jsx
     ✓ marca correctamente los días no disponibles como 'No' (8 ms)
     ✓ muestra la nota de horario habitual (10 ms)
 
-PASS src/components/TestimonialCard.test.jsx
+src/components/TestimonialCard.test.jsx
   TestimonialCard
     ✓ muestra nombre del usuario y testimonio (17 ms)
     ✓ muestra imagen del usuario o imagen por defecto (8 ms)
@@ -219,7 +221,7 @@ PASS src/components/TestimonialCard.test.jsx
     ✓ muestra exactamente 5 estrellas (svg) (8 ms)
     ✓ colorea correctamente las estrellas según el rating (7 ms)
 
-PASS src/components/ServiceCard.test.jsx
+src/components/ServiceCard.test.jsx
   ServiceCard
     ✓ renderiza el título, categoría y nombre del proveedor (22 ms)
     ✓ muestra la descripción y precio correctamente (8 ms)
