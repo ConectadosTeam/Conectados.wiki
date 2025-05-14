@@ -157,7 +157,6 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Resultado obtenido:**  200 OK
 * **Observación:** Se recuperaron correctamente los servicios registrados por el prestador con ID 2. En este caso, el servicio listado incluye imagen en formato `base64`.
 
----
 
 
 ## 3. Pruebas sobre la entidad **Reseña**
@@ -171,7 +170,7 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Resultado obtenido:**  200 OK
 * **Observación:** La reseña fue registrada exitosamente y quedó asociada correctamente al buscador, prestador y servicio indicados. El nombre del buscador también fue devuelto en la respuesta para referencia.
 
----
+
 
 
 
