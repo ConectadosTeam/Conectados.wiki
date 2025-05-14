@@ -8,8 +8,6 @@ La arquitectura de conectados se basa en una estructura de tres capas.
 * Frontend: React + Vite + Tailwind CSS (en desarrollo)
 * Backend: Java + Spring Boot
 * Base de datos: MySQL (local)
-* Testing:
-* Despliegue: 
 * Control de versiones: Git + GitHub
 * Gestión de tareas: Jira + Slack
 
