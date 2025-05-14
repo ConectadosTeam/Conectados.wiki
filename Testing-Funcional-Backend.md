@@ -16,7 +16,6 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 * **Resultado obtenido:**  200 OK
 * **Observación:** El usuario fue registrado correctamente con el rol BUSCADOR y sin errores.
 
----
 
 ###  Caso 2: Registrar **usuario PRESTADOR** (Exitoso)
 
@@ -28,15 +27,11 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 * **Resultado obtenido:**  200 OK
 * **Observación:** El usuario fue registrado correctamente con los campos adicionales asociados a su rol.
 
----
 
 ###  Caso 3: Intento de registro con **correo duplicado** (Falla Corregida)
 
 <img src="https://github.com/user-attachments/assets/37302f66-b34c-4a3a-9130-baf4203da0f0" alt="Error correo duplicado" width="500"/>
 
-
-
-<img src="https://github.com/user-attachments/assets/37302f66-b34c-4a3a-9130-baf4203da0f0" alt="Error correo duplicado" width="500"/>
 
 * **Entrada:** correo ya registrado previamente
 * **Resultado esperado:** `409 Conflict`
@@ -44,7 +39,6 @@ A continuación se detallan los casos evaluados, junto con sus resultados y obse
 * **Observación inicial:**
   El sistema permitía crear múltiples usuarios con el mismo correo electrónico, lo cual representa una **violación del principio de unicidad** en la identificación de usuarios. Esto generaba inconsistencias y ambigüedad en el login, asignación de servicios, y trazabilidad de acciones del usuario.
 
----
 
 ### **Corrección aplicada**
 
@@ -74,9 +68,6 @@ Esta verificación consulta al repositorio (`usuarioRepository`) si ya existe un
   ```
 * **Estado:** Corregido exitosamente. La verificación de unicidad quedó integrada dentro del flujo de negocio.
 
----
-
-¿Quieres que incorpore esta versión extendida directamente al documento Markdown de pruebas funcionales?
 
 
 ###  Caso 4: Obtener Usuario por su **ID**
@@ -88,7 +79,7 @@ Esta verificación consulta al repositorio (`usuarioRepository`) si ya existe un
 * **Resultado obtenido:**  200 OK
 * **Observación:** Se obtuvo correctamente el detalle del usuario según el ID consultado.
 
----
+
 
 ## 2. Pruebas sobre la entidad **Servicio**
 
@@ -101,8 +92,6 @@ Esta verificación consulta al repositorio (`usuarioRepository`) si ya existe un
 * **Resultado obtenido:**  200 OK
 * **Observación:** El servicio fue creado correctamente y quedó asociado al prestador correspondiente. Se validaron todos los campos obligatorios.
 
----
-
 
 ###  Caso 2: Editar un servicio
 
@@ -114,7 +103,6 @@ Esta verificación consulta al repositorio (`usuarioRepository`) si ya existe un
 * **Observación:**  
 El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion`, `categoria`, `foto`, `descripcion`). Otros datos como `id`, `prestador` o `resenas` no deben enviarse.
 
----
 
 ###  Caso 3: Eliminar un servicio
 
@@ -124,7 +112,7 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Resultado esperado:**  204 sin contenido y el servicio con ID 4 es eliminado correctamente del sistema.
 * **Resultado obtenido:**  204 No Content
 * **Observación:** El servicio fue eliminado correctamente. La respuesta '204' confirma la eliminación sin necesidad de retornar contenido. 
----
+
 
 ###  Caso 4: Obtener Servicio por su **ID**
 
@@ -135,7 +123,6 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Resultado obtenido:**  200 OK
 * **Observación:** Se obtuvo correctamente el servicio con todos sus atributos. La imagen se devuelve en formato `base64` como string en el campo `foto`.
 
----
 
 ###  Caso 4: Obtener Servicio por su **ID**
 
@@ -146,7 +133,7 @@ El backend actualiza solo campos específicos (`nombre`, `precio`, `zonaAtencion
 * **Resultado obtenido:**  200 OK
 * **Observación:** Se obtuvo correctamente el servicio con todos sus atributos. La imagen se devuelve en formato `base64` como string en el campo `foto`.
 
----
+
 
 ###  Caso 4: Obtener Servicio por el **ID** del Usuario *PRESTADOR*
 
