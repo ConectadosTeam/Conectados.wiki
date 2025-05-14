@@ -27,6 +27,7 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 ## Supuestos y Dependencias
 
 - [Supuestos →](https://github.com/ConectadosTeam/Conectados/wiki/Supuestos)
+- [Dependencias →](https://github.com/ConectadosTeam/Conectados/wiki/Dependencias)
 
 
 
