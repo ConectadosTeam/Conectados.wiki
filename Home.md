@@ -1,3 +1,6 @@
+# Wiki del Proyecto – Conectados
+
+
 ## Resumen del proyecto
 
 Conectados es una plataforma web desarrollada con el objetivo de facilitar la conexión entre personas que ofrecen servicios a domicilio (como peluquería, electricidad, jardinería, entre otros) y quienes los necesitan. Su propósito es ofrecer un canal confiable, eficiente y seguro para agendar servicios, administrar citas y compartir experiencias mediante reseñas.
