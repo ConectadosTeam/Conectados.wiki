@@ -26,7 +26,7 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 
 ## Supuestos y Dependencias
 
-- [Evidencia de trabajo →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo)
+- [Supuestos →](https://github.com/ConectadosTeam/Conectados/wiki/Supuestos)
 
 
 
