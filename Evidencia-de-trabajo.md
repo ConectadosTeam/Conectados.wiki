@@ -30,11 +30,12 @@ El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que fa
  
 ![image](https://github.com/user-attachments/assets/7834650f-c4c9-42e2-b7ee-bf13f790b5e5)
 ![image](https://github.com/user-attachments/assets/f9fefcc2-95f6-4e3f-a87d-9ae893b92aef)
-
+![image](https://github.com/user-attachments/assets/570ae438-e06e-4b3a-b3e8-e64ed47b347a)
 ![Captura de pantalla 2025-05-13 095359](https://github.com/user-attachments/assets/4602432f-4baa-49ab-bdcd-0a080d9e04b6)
 
-Pruebas Manuales Postman
+# Pruebas Funcionales Manuales Postman
 
+#### Evidencia:
 ![image](https://github.com/user-attachments/assets/2a0b52e0-163a-4058-9305-e37eab10b58a)
 
 Pruebas unitarias JEST previo integración backend
