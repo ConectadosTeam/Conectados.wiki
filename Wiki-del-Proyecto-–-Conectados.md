@@ -1,7 +1,10 @@
-# Wiki del Proyecto – Conectados
+## Resumen del proyecto
 
-**Conectados** es una plataforma web que busca facilitar la conexión entre personas que requieren servicios a domicilio (clientes) y quienes lo ofrecen (prestadores). La aplicación permite a los usuarios registrarse, publicar y agendar servicios de forma sencilla.  
-Está orientada principalmente a trabajadores independientes que deseen ofrecer sus servicios, y a personas que buscan contratar ayuda con distintos trabajos informales.  
+Conectados es una plataforma web desarrollada con el objetivo de facilitar la conexión entre personas que ofrecen servicios a domicilio (como peluquería, electricidad, jardinería, entre otros) y quienes los necesitan. Su propósito es ofrecer un canal confiable, eficiente y seguro para agendar servicios, administrar citas y compartir experiencias mediante reseñas.
+
+El proyecto incluye una arquitectura basada en roles (buscador, prestador y administrador), y cuenta con funcionalidades clave como registro de usuarios, publicación de servicios, búsqueda con filtros, gestión de citas y sistema de calificaciones.
+
+El sistema fue construido utilizando React.js para el frontend, Spring Boot para el backend y MySQL como base de datos, con despliegue pensado en infraestructura en la nube (AWS). Su alcance contempla tanto la gestión de la oferta (por parte de prestadores) como la demanda de servicios (por parte de buscadores), sin integrar pagos electrónicos en esta etapa.  
 
 ## Requrimientos 
 
