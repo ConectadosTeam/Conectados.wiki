@@ -31,6 +31,4 @@ Está orientada principalmente a trabajadores independientes que deseen ofrecer 
 
 
 
-## Páginas relacionadas de la wiki:
 
-- [Ver arquitectura del sistema →](./Arquitectura-del-sistema.)
