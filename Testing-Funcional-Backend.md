@@ -1,8 +1,12 @@
 # Pruebas Funcionales
 
+
 Se realizaron pruebas sobre los principales escenarios de los endpoints desarrollados en el backend de **Conectados**. No se ejecutó el CRUD completo de cada entidad. Solo se validaron los **endpoints utilizados directamente en los flujos funcionales** implementados durante la Entrega 1 (por ejemplo: registro de usuarios, creación de servicios y agendamiento de citas).
 
+Las pruebas fueron realizadas utilizando **Postman**, permitiendo enviar solicitudes HTTP y verificar las respuestas esperadas del sistema frente a distintos casos de entrada.
+
 A continuación se detallan los casos evaluados, junto con sus resultados y observaciones:
+
 
 ## 1. Pruebas sobre la entidad **Usuario**
 
