@@ -27,6 +27,8 @@ El trabajo se organizó en dos subgrupos:
 - [Requerimientos Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos)
 - [Requerimientos No Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos-No-Funcionales)
 
+# Entrega 1
+
 ## Trabajo Realizado
 
 - [Flujos de Acción →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
@@ -50,3 +52,4 @@ El trabajo se organizó en dos subgrupos:
 
 
 
+# Entrega 2
