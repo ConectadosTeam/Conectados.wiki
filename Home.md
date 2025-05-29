@@ -29,10 +29,15 @@ El trabajo se organizó en dos subgrupos:
 
 ## Trabajo Realizado
 
-- [Flujos de Acción - Entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
-- [Flujos de Acción - Entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n-%E2%80%90-Entrega-2)
-- [Tareas - Entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas)
-- [Tareas - Entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas-%E2%80%90-Entrega-2)
+### Entrega 1
+
+- [Flujos de Acción →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
+- [Tareas →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas)
+
+### Entrega 2
+
+- [Flujos de Acción →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n-%E2%80%90-Entrega-2)
+- [Tareas →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas-%E2%80%90-Entrega-2)
 
 ## Evidencia del Trabajo 
  
@@ -40,10 +45,16 @@ El trabajo se organizó en dos subgrupos:
 
 ## Estrategia de Pruebas
 
+### Entrega 1
 - [Testing Funcional Manual Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual-Frontend)
 - [Testing Unitario Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend)
+
 - [Testing Funcional Manual Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Backend)
 - [Testing Unitario Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Backend)
+
+### Entrega 2
+- [Testing Funcional Manual Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Backend--%E2%80%90-Entrega-2)
+- [Testing Unitario Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Backend-%E2%80%90-Entrega-2)
 
 ## Supuestos y Dependencias
 
