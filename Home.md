@@ -31,7 +31,8 @@ El trabajo se organizó en dos subgrupos:
 
 - [Flujos de Acción - Entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
 - [Flujos de Acción - Entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n-%E2%80%90-Entrega-2)
-- [Tareas →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas)
+- [Tareas - Entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas)
+- [Tareas - Entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas-%E2%80%90-Entrega-2)
 
 ## Evidencia del Trabajo 
  
