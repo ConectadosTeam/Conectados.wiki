@@ -27,11 +27,10 @@ El trabajo se organizó en dos subgrupos:
 - [Requerimientos Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos)
 - [Requerimientos No Funcionales →](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos-No-Funcionales)
 
-# Entrega 1
-
 ## Trabajo Realizado
 
-- [Flujos de Acción →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
+- [Flujos de Acción - Entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n)
+- [Flujos de Acción - Entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Flujos-de-Acci%C3%B3n-%E2%80%90-Entrega-2)
 - [Tareas →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas)
 
 ## Evidencia del Trabajo 
@@ -51,5 +50,3 @@ El trabajo se organizó en dos subgrupos:
 - [Dependencias →](https://github.com/ConectadosTeam/Conectados/wiki/Dependencias)
 
 
-
-# Entrega 2
