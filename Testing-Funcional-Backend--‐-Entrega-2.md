@@ -83,38 +83,37 @@ A continuación, se detallan los casos evaluados durante esta fase de pruebas, j
 
 
 
+### Caso 3: Actualizar **usuario PRESTADOR** con rol "BUSCADOR" activado (Exitoso)
 
-### Caso 3: Registrar **usuario PRESTADOR**, con rol "BUSCADOR" activado (Exitoso)
+![image](https://github.com/user-attachments/assets/c7405914-778c-43e5-9dd3-2f006b3dd119)
+![image](https://github.com/user-attachments/assets/b05a1777-cf1f-49f5-8116-c9b4696b01cc)
 
-![image](https://github.com/user-attachments/assets/f225e433-c5f4-41cb-b7fc-1c44462e6d44)
-![image](https://github.com/user-attachments/assets/88f4c8a1-14bf-42da-b278-c1adb829a98f)
+**Objetivo:** Validar la correcta integración del campo `numero` y verificar los cambios implementados para la actualización de un usuario con los roles "BUSCADOR" y "PRESTADOR", activando el rol "PRESTADOR" y actualizando los datos de acuerdo a ese rol.
 
-**Objetivo:** Validar la correcta integración del campo `numero` y verificar los cambios implementados para el registro de un usuario con el rol de `PRESTADOR` y con la lista de roles con "PRESTADOR" y "BUSCADOR".
-
-* **Método de prueba:** POST a `http://localhost:8080/api/auth/register`
+* **Método de prueba:** PUT a `http://localhost:8080/api/auth/update/37`
 * **Cuerpo de la solicitud:**
   ```json
   {
-    "nombre": "Carlos Rodríguez",
-    "correo": "carlos.rodriguez@gmail.com",
+    "id": 37,
+    "nombre": "Ana Gómez",
+    "correo": "ana.gomez@gmail.com",
     "contrasena": "password123",
     "foto": "",
-    "numero": "56998765432",
+    "numero": "56987654321",
     "roles": ["BUSCADOR", "PRESTADOR"],
     "rolActivo": "PRESTADOR",
-    "zonaAtencion": "Valparaiso",
-    "categoria": ["Fontanero", "Electricista"],
-    "descripcion": "Profesional con experiencia en fontanería y electricidad.",
-    "disponibilidad": ["Martes", "Jueves", "Sábado"],
+    "zonaAtencion": "Santiago",
+    "categoria": ["Electricista", "Fontanero"],
+    "descripcion": "Profesional con experiencia en electricidad y fontanería.",
+    "disponibilidad": ["Lunes", "Miércoles", "Viernes"],
     "horaInicio": "08:00:00",
     "horaFin": "18:00:00",
     "permisos": []
   }
   ```
 
-* **Resultado esperado:** `201 Created` con la información del usuario creado, incluyendo el número de teléfono y el rol asignado correctamente.
-* **Resultado obtenido:** `201 Created`
-* **Observación:** El campo `numero` fue integrado correctamente, y los roles `BUSCADOR` y `PRESTADOR` fueron asignados correctamente. Los demás campos se registraron sin inconvenientes.
+* **Resultado esperado:** `200 OK` con la información del usuario actualizado, incluyendo el número de teléfono, los roles asignados correctamente y la activación del rol "PRESTADOR".
+* **Resultado obtenido:** `200 OK`
+* **Observación:** El campo `numero` fue integrado correctamente, y los roles `BUSCADOR` y `PRESTADOR` fueron asignados correctamente. La información del perfil fue actualizada sin inconvenientes.
 
-**Conclusión:** La prueba fue exitosa, validando que el número de teléfono y los roles fueron correctamente integrados y asignados durante el proceso de registro del usuario.
-
+**Conclusión:** La prueba fue exitosa, validando que el número de teléfono y los roles fueron correctamente actualizados y el rol "PRESTADOR" fue activado correctamente durante el proceso de actualización del usuario.
