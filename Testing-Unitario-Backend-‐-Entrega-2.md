@@ -66,8 +66,6 @@ Asignando una prueba de éxito en cada caso y de fallo (donde el sistema control
 | registrarUsuario_correoExistente_deberiaLanzarExcepcion | Lanza excepción si el correo ya está registrado |
 | obtenerUsuarioPorId_existente_deberiaRetornarUsuario | Retorna correctamente un usuario existente por ID |
 | obtenerUsuarioPorId_noExistente_deberiaRetornarVacio | Retorna vacío si el ID no existe |
-| actualizarUsuario_conDTO_deberiaActualizarUsuario | Actualiza exitosamente los datos de un usuario desde un DTO |
-| actualizarUsuario_conEntidadUsuario_deberiaActualizarUsuario | Actualiza un usuario directamente desde la entidad `Usuario` |
 | login_credencialesValidas_deberiaAutenticar | Login correcto con correo y contraseña válidos |
 | login_contrasenaIncorrecta_deberiaFallarf | Fallo de login si la contraseña no coincide |
 | eliminarUsuario_deberiaEliminarUsuario | Elimina correctamente un usuario existente |
