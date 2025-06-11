@@ -91,7 +91,27 @@ A continuación, se detallan los casos evaluados durante esta fase de pruebas, j
 **Objetivo:** Validar la correcta integración del campo `numero` y verificar los cambios implementados para la actualización de un usuario con los roles "BUSCADOR" y "PRESTADOR", activando el rol "PRESTADOR" y actualizando los datos de acuerdo a ese rol.
 
 * **Método de prueba:** PUT a `http://localhost:8080/api/auth/update/37`
-* **Cuerpo de la solicitud:**
+* **Cuerpo de la solicitud previa:**
+  ```json
+  {
+    "id": 37,
+    "nombre": "Ana Gómez",
+    "correo": "ana.gomez@gmail.com",
+    "contrasena": "password123",
+    "foto": "",
+    "numero": "56987654321",
+    "roles": ["BUSCADOR"],
+    "rolActivo": "BUSCADOR",
+    "zonaAtencion": null,
+    "categoria": [],
+    "descripcion": null,
+    "disponibilidad": [],
+    "horaInicio": null,
+    "horaFin": null,
+    "permisos": []
+  }
+  ```
+* **Cuerpo de la solicitud actualizado:**
   ```json
   {
     "id": 37,
