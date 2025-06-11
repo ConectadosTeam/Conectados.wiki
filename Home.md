@@ -56,6 +56,11 @@ El trabajo se organizó en dos subgrupos:
 - [Testing Funcional Manual Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Backend--%E2%80%90-Entrega-2)
 - [Testing Unitario Backend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Backend-%E2%80%90-Entrega-2)
 
+
+## Pipeline de Integración Continua 
+- [Jenkins](https://github.com/ConectadosTeam/Conectados/wiki/Jenkins)
+
+
 ## Supuestos y Dependencias
 
 - [Supuestos →](https://github.com/ConectadosTeam/Conectados/wiki/Supuestos)
