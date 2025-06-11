@@ -191,14 +191,6 @@ src/pages/RegisterPage.test.jsx
     ✓ registra correctamente y redirige al dashboard después de aceptar los términos 
     ✓ muestra error y NO registra si los términos no están aceptados 
 
-src/pages/RegisterProPage.test.jsx
-  RegisterProPage
-    ✓ renderiza todos los campos 
-    ✓ muestra error si contraseñas no coinciden 
-    ✓ muestra error si no se selecciona disponibilidad 
-    ✓ muestra error si el email ya está registrado 
-    ✓ registra correctamente y redirige a /pro-dashboard
-
 src/pages/HomePage.test.jsx
   HomePage
     ✓ renderiza el título y el texto principal
