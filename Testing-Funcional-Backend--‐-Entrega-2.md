@@ -1,3 +1,16 @@
+# Pruebas Funcionales - Segunda Entrega
+
+En esta segunda entrega, se realizaron pruebas sobre los principales escenarios de los endpoints desarrollados en el backend de **Conectados**, enfocados en los nuevos requerimientos implementados, principalmente **Chat interno entre usuarios** y **Cambio de rol posterior al registro**.
+
+### Herramientas de prueba
+
+Las pruebas fueron realizadas utilizando **Postman**, que permitió simular las solicitudes HTTP y verificar las respuestas esperadas, además de validar la correcta integración de ambos requerimientos en el sistema.
+
+### Casos evaluados:
+
+A continuación, se detallan los casos evaluados durante esta fase de pruebas, junto con los resultados obtenidos y las observaciones correspondientes. Estos casos incluyen la verificación de la creación de usuarios, el chat interno y la funcionalidad del cambio de rol. Todos los flujos de trabajo fueron probados para asegurar que cumplieran con los requisitos establecidos en los requerimientos **RFN-10** y **RFN-14**.
+
+
 ## 1. Pruebas sobre la entidad **Usuario**
 
 ### Caso 1: Registrar **usuario PRESTADOR** (Exitoso)
