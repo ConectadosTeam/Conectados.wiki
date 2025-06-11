@@ -6,9 +6,7 @@ Durante el desarrollo de la aplicación **Conectados** en la entrega 2, se incor
 
 El usuario con rol **BUSCADOR** mantiene el flujo básico de búsqueda y agendamiento desarrollado en la entrega anterior, pero ahora cuenta con funcionalidades adicionales que enriquecen su experiencia.
 
-Al navegar por los resultados de búsqueda o al ingresar al detalle de un servicio, el **buscador** puede acceder al **perfil completo del prestador**, que incluye su descripción profesional, los servicios activos, la disponibilidad horaria y la valoración general obtenida mediante reseñas de otros usuarios.
-
-Además, en el panel personal del **BUSCADOR**, ahora tiene la opción de contactar directamente al **prestador** desde la sección de **Citas Programadas**. Si el buscador ha agendado un servicio, podrá comunicarse con el prestador de manera directa mediante un enlace a **WhatsApp** usando el número de teléfono del prestador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)). Esta solución permite una comunicación directa y rápida usando una plataforma familiar para la mayoría de los usuarios.
+En su panel personal, ahora tiene la opción de contactar directamente al **prestador** desde la sección de **Citas Programadas**. Si el buscador ha agendado un servicio, podrá comunicarse con el prestador de manera directa mediante un enlace a **WhatsApp** usando el número de teléfono del prestador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)). **Nota:** La comunicación solo se generará si el prestador tiene su número de teléfono registrado en el sistema. Si no tiene el número registrado, el sistema indicará que el usuario no tiene su número registrado.
 
 Asimismo, el **buscador** ahora puede ingresar a su panel personal y acceder a la opción **“Cambiar rol”**. Si desea ofrecer servicios además de buscar, puede cambiar su rol a **Prestador**, accediendo al formulario correspondiente para completar su perfil profesional ([RFN-14](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-14)). Esta funcionalidad habilita ambos roles sin perder el historial ni la información anterior.
 
@@ -16,7 +14,7 @@ Asimismo, el **buscador** ahora puede ingresar a su panel personal y acceder a l
 
 El usuario con rol **PRESTADOR** también se ha beneficiado de nuevas funcionalidades implementadas en esta entrega.
 
-Desde su panel personal, ahora tiene la opción de contactar directamente al **buscador** que agendó un servicio. Esto es posible desde la sección de **Citas Programadas**, donde el prestador puede ver las citas agendadas y comunicarse con el buscador mediante un enlace a **WhatsApp** utilizando el número de teléfono del buscador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)).
+Desde su panel personal, ahora tiene la opción de contactar directamente al **buscador** que agendó un servicio. Esto es posible desde la sección de **Citas Programadas**, donde el prestador puede ver las citas agendadas y comunicarse con el buscador mediante un enlace a **WhatsApp** utilizando el número de teléfono del buscador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)). **Nota:** Al igual que en el caso del buscador, la comunicación solo se generará si el buscador tiene su número registrado en el sistema. Si no tiene el número registrado, el sistema indicará que el usuario no tiene su número registrado.
 
 Además, si el prestador desea también buscar servicios, puede acceder a la opción **“Cambiar rol”** y activar el rol de *Buscador*, accediendo así al flujo completo de búsqueda y agendamiento sin necesidad de crear una nueva cuenta ([RFN-14](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-14)).
 
@@ -26,7 +24,7 @@ De este modo, los prestadores ahora tienen mayor control sobre su información y
 
 Los siguientes requerimientos fueron implementados total o parcialmente como parte de los flujos funcionales abordados en esta segunda entrega:
 
-* **RFN-10** – Chat interno entre usuarios (implementado como enlace a WhatsApp a través del número de teléfono del prestador)  
+* **RFN-10** – Chat interno entre usuarios (implementado como enlace a WhatsApp a través del número de teléfono del prestador o buscador)  
 * **RFN-14** – Cambio de rol posterior al registro
 
 ## Requerimientos No Implementados (Pendientes)
