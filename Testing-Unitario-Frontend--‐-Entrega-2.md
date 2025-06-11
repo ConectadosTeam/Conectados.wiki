@@ -138,7 +138,7 @@ src/context/AuthContext.test.jsx
     ✓ useEffect debería eliminar el header de autorización cuando el token es nulo
 ```
 
-### Pruebas en Paginas
+### Pruebas en Paginas (Temporalmente en Construcción)
 
 ```
 src/pages/ServiceDetailPage.test.jsx
