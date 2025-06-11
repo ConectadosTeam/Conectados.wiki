@@ -42,7 +42,7 @@ El trabajo se organizó en dos subgrupos:
 ## Evidencia del Trabajo 
  
 - [Evidencia de trabajo entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo)
-- [Evidencia de trabajo entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo)
+- [Evidencia de trabajo entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo-entrega-2)
 
 ## Estrategia de Pruebas
 
