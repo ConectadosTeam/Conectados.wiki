@@ -6,9 +6,9 @@ Durante el desarrollo de la aplicación **Conectados** en la entrega 2, se incor
 
 El usuario con rol **BUSCADOR** mantiene el flujo básico de búsqueda y agendamiento desarrollado en la entrega anterior, pero ahora cuenta con funcionalidades adicionales que enriquecen su experiencia.
 
-Al navegar por los resultados de búsqueda o al ingresar al detalle de un servicio, el **buscador** puede acceder al **perfil completo del prestador** ([RFN-08](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-8)). Esta vista incluye su descripción profesional, los servicios activos, la disponibilidad horaria y la valoración general obtenida mediante reseñas de otros usuarios.
+Al navegar por los resultados de búsqueda o al ingresar al detalle de un servicio, el **buscador** puede acceder al **perfil completo del prestador**, que incluye su descripción profesional, los servicios activos, la disponibilidad horaria y la valoración general obtenida mediante reseñas de otros usuarios.
 
-Además, se ha habilitado un botón **“Contactar”** que redirige directamente a una conversación por **WhatsApp** con el prestador correspondiente, usando el número de teléfono del prestador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)). Esta solución permite una comunicación directa y rápida usando una plataforma familiar para la mayoría de los usuarios, evitando la necesidad de desarrollar un sistema de mensajería interna completo en esta etapa.
+Además, en el panel personal del **BUSCADOR**, ahora tiene la opción de contactar directamente al **prestador** desde la sección de **Citas Programadas**. Si el buscador ha agendado un servicio, podrá comunicarse con el prestador de manera directa mediante un enlace a **WhatsApp** usando el número de teléfono del prestador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)). Esta solución permite una comunicación directa y rápida usando una plataforma familiar para la mayoría de los usuarios.
 
 Asimismo, el **buscador** ahora puede ingresar a su panel personal y acceder a la opción **“Cambiar rol”**. Si desea ofrecer servicios además de buscar, puede cambiar su rol a **Prestador**, accediendo al formulario correspondiente para completar su perfil profesional ([RFN-14](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-14)). Esta funcionalidad habilita ambos roles sin perder el historial ni la información anterior.
 
@@ -16,7 +16,9 @@ Asimismo, el **buscador** ahora puede ingresar a su panel personal y acceder a l
 
 El usuario con rol **PRESTADOR** también se ha beneficiado de nuevas funcionalidades implementadas en esta entrega.
 
-Desde su panel personal, ahora puede acceder a la sección **“Cambiar rol”**, lo que le permite activar el rol de *Buscador* y acceder así al flujo completo de búsqueda y agendamiento sin necesidad de crear una nueva cuenta ([RFN-14](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-14)).
+Desde su panel personal, ahora tiene la opción de contactar directamente al **buscador** que agendó un servicio. Esto es posible desde la sección de **Citas Programadas**, donde el prestador puede ver las citas agendadas y comunicarse con el buscador mediante un enlace a **WhatsApp** utilizando el número de teléfono del buscador ([RFN-10](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-10)).
+
+Además, si el prestador desea también buscar servicios, puede acceder a la opción **“Cambiar rol”** y activar el rol de *Buscador*, accediendo así al flujo completo de búsqueda y agendamiento sin necesidad de crear una nueva cuenta ([RFN-14](https://github.com/ConectadosTeam/Conectados/wiki/Requerimientos#-requerimiento-14)).
 
 De este modo, los prestadores ahora tienen mayor control sobre su información y mayor flexibilidad de uso, gestionando su identidad y roles desde una interfaz integrada.
 
@@ -31,7 +33,7 @@ Los siguientes requerimientos fueron implementados total o parcialmente como par
 
 Los siguientes requerimientos **no se abordaron en esta entrega** y están pendientes para próximas iteraciones:
 
-* **RFN-08** – Acceso al perfil del prestador *(Se implementó parcialmente en esta entrega, ya que solo el rol **BUSCADOR** tiene acceso a esta funcionalidad)*  
+* **RFN-08** – Acceso al perfil del prestador 
 * **RFN-12** – Edición de perfil personal del usuario *(No se implementó en esta entrega, los usuarios no pueden editar su perfil personal aún)*  
 * **RFN-09** – Notificaciones automáticas por eventos *(Aún no se genera ni muestra notificación automática en panel ni por correo)*  
 * **RFN-13** – Panel de administración del sistema *(No se encuentra implementado el panel exclusivo para gestionar contenido y usuarios)*
