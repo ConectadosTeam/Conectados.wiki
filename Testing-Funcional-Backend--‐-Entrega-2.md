@@ -1,1 +1,107 @@
-qaaaaaaaaaaa
+## 1. Pruebas sobre la entidad **Usuario**
+
+### Caso 1: Registrar **usuario PRESTADOR** (Exitoso)
+![image](https://github.com/user-attachments/assets/2e659344-cc5d-4cf3-a356-a9f57cf3a8b8)
+![image](https://github.com/user-attachments/assets/cdbf10ad-9165-4222-8b4d-304e617fcd57)
+
+**Objetivo:** Validar la correcta integración del campo `numero` y verificar los cambios implementados para el cambio de rol de usuario en la creación de un prestador.
+
+* **Método de prueba:** POST a `http://localhost:8080/api/auth/register`
+* **Cuerpo de la solicitud:**
+  ```json
+  {
+    "nombre": "Juan Pérez",
+    "correo": "juan.perez@gmail.com",
+    "contrasena": "password123",
+    "foto": "",
+    "numero": "56986171519",
+    "roles": ["PRESTADOR"],
+    "rolActivo": "PRESTADOR",
+    "zonaAtencion": "Santiago",
+    "categoria": ["Electricista", "Carpintero"],
+    "descripcion": "Profesional con experiencia en electricidad y carpintería.",
+    "disponibilidad": ["Lunes", "Miércoles", "Viernes"],
+    "horaInicio": "08:00:00",
+    "horaFin": "18:00:00",
+    "permisos": []
+  }
+
+
+* **Resultado esperado:** `201 Created` con la información del usuario creado, incluyendo el número de teléfono y el rol asignado correctamente.
+* **Resultado obtenido:** `201 Created`
+* **Observación:** La integración del campo `numero` fue exitosa, y el rol de usuario fue correctamente asignado a "PRESTADOR". El usuario se registró adecuadamente con los valores esperados.
+
+**Conclusión:** La prueba fue exitosa, validando que tanto el número de teléfono como el rol de `PRESTADOR` fueron correctamente integrados y asignados durante el proceso de registro del usuario.
+
+### Caso 2: Registrar **usuario BUSCADOR** (Exitoso)
+
+
+![image](https://github.com/user-attachments/assets/639d9847-7e37-4dd4-97e5-62fa2d12fb3f)
+![image](https://github.com/user-attachments/assets/7d412353-b033-40e4-9665-4bd8d7544179)
+
+**Objetivo:** Validar la correcta integración del campo `numero` y verificar los cambios implementados para el registro de un usuario con el rol de `BUSCADOR`.
+
+* **Método de prueba:** POST a `http://localhost:8080/api/auth/register`
+* **Cuerpo de la solicitud:**
+  ```json
+  {
+    "nombre": "Ana Gómez",
+    "correo": "ana.gomez@gmail.com",
+    "contrasena": "password123",
+    "foto": "",
+    "numero": "56987654321",
+    "roles": ["BUSCADOR"],
+    "rolActivo": "BUSCADOR",
+    "zonaAtencion": null,
+    "categoria": [],
+    "descripcion": null,
+    "disponibilidad": null,
+    "horaInicio": null,
+    "horaFin": null,
+    "permisos": null
+  }
+  ```
+
+* **Resultado esperado:** `201 Created` con la información del usuario creado, incluyendo el número de teléfono y el rol asignado correctamente.
+* **Resultado obtenido:** `201 Created`
+* **Observación:** El campo `numero` fue integrado correctamente, y el rol de usuario se asignó como `BUSCADOR`. Los campos opcionales se enviaron como `null` como se esperaba, sin que causara problemas en el registro.
+
+**Conclusión:** La prueba fue exitosa, validando que el número de teléfono y el rol `BUSCADOR` fueron correctamente integrados y asignados durante el proceso de registro del usuario.
+
+
+
+
+### Caso 3: Registrar **usuario PRESTADOR**, con rol "BUSCADOR" activado (Exitoso)
+
+![image](https://github.com/user-attachments/assets/f225e433-c5f4-41cb-b7fc-1c44462e6d44)
+![image](https://github.com/user-attachments/assets/88f4c8a1-14bf-42da-b278-c1adb829a98f)
+
+**Objetivo:** Validar la correcta integración del campo `numero` y verificar los cambios implementados para el registro de un usuario con el rol de `PRESTADOR` y con la lista de roles con "PRESTADOR" y "BUSCADOR".
+
+* **Método de prueba:** POST a `http://localhost:8080/api/auth/register`
+* **Cuerpo de la solicitud:**
+  ```json
+  {
+    "nombre": "Carlos Rodríguez",
+    "correo": "carlos.rodriguez@gmail.com",
+    "contrasena": "password123",
+    "foto": "",
+    "numero": "56998765432",
+    "roles": ["BUSCADOR", "PRESTADOR"],
+    "rolActivo": "PRESTADOR",
+    "zonaAtencion": "Valparaiso",
+    "categoria": ["Fontanero", "Electricista"],
+    "descripcion": "Profesional con experiencia en fontanería y electricidad.",
+    "disponibilidad": ["Martes", "Jueves", "Sábado"],
+    "horaInicio": "08:00:00",
+    "horaFin": "18:00:00",
+    "permisos": []
+  }
+  ```
+
+* **Resultado esperado:** `201 Created` con la información del usuario creado, incluyendo el número de teléfono y el rol asignado correctamente.
+* **Resultado obtenido:** `201 Created`
+* **Observación:** El campo `numero` fue integrado correctamente, y los roles `BUSCADOR` y `PRESTADOR` fueron asignados correctamente. Los demás campos se registraron sin inconvenientes.
+
+**Conclusión:** La prueba fue exitosa, validando que el número de teléfono y los roles fueron correctamente integrados y asignados durante el proceso de registro del usuario.
+
