@@ -94,14 +94,15 @@ Pruebas Unitarias que fueron actualizadas tras el quinto ciclo de ejecución con
 
 - **Cobertura de escenarios negativos**: No basta con probar que el sistema funciona bien cuando todo va bien. Es esencial probar que también se comporta correctamente cuando:
 - Las entidades no existen (Ids inexistentes, búsqueda fallida).
-- Se ingresan datos inválidos.
-- Se rompen reglas de negocio (por ejemplo, intentar agendar una cita duplicada o usar un rol incorrecto).
-- Se espera que se arroje una excepción controlada.
+  - Se ingresan datos inválidos.
+  - Se rompen reglas de negocio (por ejemplo, intentar agendar una cita duplicada o usar un rol incorrecto).
+  - Se espera que se arroje una excepción controlada.
+
 
 - **Nomenclatura de métodos de test**: Mantener siempre el esquema MDE;
 Method_Do?_Expect.
 
-- ** Objetivo del testing**  
+- **Objetivo del testing**  
   Las pruebas no son solo para validar que algo funciona, sino para garantizar que el sistema:
   - Sea confiable.
   - Responda a errores de forma controlada.
