@@ -180,13 +180,13 @@ PASS src/pages/LoginPage.test.jsx
     ✓ debería llamar a la API, ejecutar login y navegar al dashboard en un inicio de sesión exitoso (42 ms)
     ✓ debería mostrar un mensaje de error si las credenciales son incorrectas (71 ms)
     ✓ debería tener un enlace a la página de registro (10 ms)
-'''
+```
 
 
 
 ### Pruebas en Components:
 
-'''
+```
 
 PASS src/components/RescheduleAppointmentModal.test.jsx
   RescheduleAppointmentModal
@@ -330,13 +330,13 @@ PASS src/components/ProtectedRoute.test.jsx
 Metrica Total: 
 
 
-'''
+```
 Test Suites: 27 passed, 27 total
 Tests:       196 passed, 196 total
 Snapshots:   0 total
 Time:        15.693 s
 Ran all test suites.
-'''
+```
 
 
 ## Errores de Testing y Soluciones Aplicadas
