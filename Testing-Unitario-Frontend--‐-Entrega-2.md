@@ -31,6 +31,8 @@ npm test -- --coverage
 ### Pruebas en Context:
 
 ---
+
+```
 PASS src/context/AuthContext.test.jsx
   AuthContext
     ✓ debería inicializarse con valores nulos si no hay nada en localStorage (571 ms)
@@ -43,7 +45,7 @@ PASS src/context/AuthContext.test.jsx
       ✓ debería actualizar el rol activo y navegar al dashboard correcto si la API es exitosa (58 ms)
       ✓ debería mostrar una alerta si no hay usuario o token (49 ms)
       ✓ debería mostrar una alerta si la llamada a la API falla (60 ms)
----
+```
 
 ### Pruebas en Pages:
 
