@@ -66,6 +66,13 @@ El trabajo se organizó en dos subgrupos:
 - [Testing Unitario Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend--%E2%80%90-Entrega-2)
 
 ## Pipeline de Integración Continua 
+
+### Entrega 2
+
+- [Jenkins](https://github.com/ConectadosTeam/Conectados/wiki/Jenkins)
+
+### Entrega 3
+
 - [Jenkins](https://github.com/ConectadosTeam/Conectados/wiki/Jenkins)
 
 ## Pruebas con Selenium
