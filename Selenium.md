@@ -255,4 +255,51 @@ Verificar que un usuario con rol "Buscador" pueda agendar un servicio disponible
 * Mensaje de éxito
 * O bien, mensajes esperados de error como: “El prestador no trabaja ese día”.
 
+  
+
+## Requisitos previos para ejecutar las pruebas
+
+Antes de ejecutar los tests, es fundamental que tanto el **frontend como el backend** estén levantados correctamente de forma local. Para garantizar la compatibilidad y estabilidad de las pruebas, se recomienda realizar todo el procedimiento en un **entorno Linux** (Ubuntu, Debian, WSL, etc).
+
+### 1. Levantar el Frontend
+
+Ubicarse en la carpeta del proyecto frontend y ejecutar:
+
+```bash
+npm install
+npm run dev
+````
+
+  
+
+### 2. Levantar el Backend
+
+Desde la carpeta del backend del proyecto, ejecutar los siguientes comandos:
+
+```bash
+./mvnw clean install -DskipTests
+./mvnw spring-boot:run -DskipTests
+```
+
  
+
+### 3. Ejecutar los Tests UI
+
+Una vez que tanto el frontend como el backend estén funcionando correctamente en paralelo, ejecutar los tests con Maven  :
+
+```bash
+mvn test
+```
+
+Esto ejecutará todos los archivos bajo `src/test/java/com/conectados/conect/test/`, es decir, donde se encuentran los test con Selenium.
+
+ 
+
+## Notas adicionales
+
+ 
+
+* Se recomienda eliminar cualquier servicio duplicado si se ejecutan múltiples veces los tests.
+
+ 
+
