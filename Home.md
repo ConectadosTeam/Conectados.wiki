@@ -68,6 +68,11 @@ El trabajo se organizó en dos subgrupos:
 ## Pipeline de Integración Continua 
 - [Jenkins](https://github.com/ConectadosTeam/Conectados/wiki/Jenkins)
 
+## Pruebas con Selenium
+
+ - [Selenium](https://github.com/ConectadosTeam/Conectados/wiki/Selenium)
+
+
 
 ## Supuestos y Dependencias
 
