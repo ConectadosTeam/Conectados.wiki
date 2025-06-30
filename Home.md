@@ -67,8 +67,8 @@ El trabajo se organizó en dos subgrupos:
 
 ### Entrega 3
 - VIDEO: https://youtu.be/YtOcm97fG4k
-- [Testing Funcional Manual Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual-Frontend--%E2%80%90-Entrega-2)
-- [Testing Unitario Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend--%E2%80%90-Entrega-2)
+- [Testing Funcional Manual Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual-Frontend--%E2%80%90-Entrega-3)
+- [Testing Unitario Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend--%E2%80%90-Entrega-3)
 
 ## Pipeline de Integración Continua 
 
