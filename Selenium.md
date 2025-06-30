@@ -4,15 +4,16 @@
  
 <h2>Tabla Resumen</h2>
 
-ID Test | Nombre del Test | Requerimientos Verificados
--- | -- | --
-T1 | Registro de Usuario | RFN-01
-T2 | Login de Usuario | RFN-01
-T3 | Redirección desde Dashboard a BecomePro | RFN-01, RFN-07
-T4 | Flujo completo para convertirse en profesional | RFN-01, RFN-07
-T5 | Crear Servicio | RFN-02, RFN-07
-T6 | Cambio de Rol desde el Dashboard | RFN-06, RFN-07
-T7 | Búsqueda de Servicio por Nombre | RFN-03, RFN-04
+| ID Test | Nombre del Test                         | Requerimientos Verificados |
+| ------- | --------------------------------------- | -------------------------- |
+| T1      | Registro de Usuario                     | RFN-01                     |
+| T2      | Login de Usuario                        | RFN-01                     |
+| T3      | Redirección desde Dashboard a BecomePro | RFN-01, RFN-07             |
+| T4      | Flujo para Convertirse en Profesional   | RFN-01, RFN-07             |
+| T5      | Crear Servicio                          | RFN-02, RFN-07             |
+| T6      | Cambio de Rol desde el Dashboard        | RFN-06, RFN-07             |
+| T7      | Búsqueda de Servicio por Nombre         | RFN-03, RFN-04             |
+| T8      | Agendamiento de un Servicio             | RFN-05, RFN-04             |
 
 
  
@@ -231,4 +232,27 @@ Verificar que el usuario puede buscar un servicio específico por su nombre y ac
 <p>La vista de detalle carga correctamente con URL válida.</p>
 </li>
 </ul>
+
+## T8 - Agendamiento de un Servicio
+
+**Archivo:** `T8_AgendarServicioUITest.java`
+**Requerimientos verificados:** RFN-05, RFN-04
+
+**Propósito:**
+Verificar que un usuario con rol "Buscador" pueda agendar un servicio disponible seleccionando fecha y hora válidas.
+
+**Pasos automatizados:**
+
+1. Login.
+2. Accede a `/search` y busca el servicio.
+3. Entra a la vista de detalle con "Ver detalles".
+4. Ingresa una fecha  y selecciona hora.
+5. Presiona "Solicitar Servicio".
+6. Verifica aparición de un mensaje de éxito o error permitido.
+
+**Resultado esperado:**
+
+* Mensaje de éxito
+* O bien, mensajes esperados de error como: “El prestador no trabaja ese día”.
+
  
