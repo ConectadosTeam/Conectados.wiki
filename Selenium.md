@@ -299,7 +299,7 @@ Esto ejecutará todos los archivos bajo `src/test/java/com/conectados/conect/tes
 
  
 
-* Se recomienda eliminar cualquier servicio duplicado si se ejecutan múltiples veces los tests.
-
- 
+* Se recomienda eliminar cualquier servicio duplicado si se ejecutan múltiples veces los tests ingresando a este usuario de prueba:
+  * Email: `alo@alo.com`
+  * Contraseña: `1234`
 
