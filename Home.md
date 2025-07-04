@@ -91,4 +91,8 @@ El trabajo se organizó en dos subgrupos:
 - [Supuestos →](https://github.com/ConectadosTeam/Conectados/wiki/Supuestos)
 - [Dependencias →](https://github.com/ConectadosTeam/Conectados/wiki/Dependencias)
 
+## Entrega Final
+
+- [Resumen →](https://github.com/ConectadosTeam/Conectados/wiki/Entrega-final)
+
 
