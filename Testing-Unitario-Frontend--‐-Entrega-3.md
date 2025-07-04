@@ -4,7 +4,6 @@
 
 Este documento describe las pruebas automatizadas realizadas con **Jest + React Testing Library** en la aplicación **Conectados**.
 
----
 
 ## Cómo ejecutar las pruebas
 
@@ -29,8 +28,6 @@ npm test -- --coverage
 
 
 ### Pruebas en Context:
-
----
 
 ```
 PASS src/context/AuthContext.test.jsx
