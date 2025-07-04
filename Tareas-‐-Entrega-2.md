@@ -11,7 +11,7 @@
 - **5–6 puntos**: Lógica más compleja, validaciones cruzadas, conexión frontend-backend.
 - **7 puntos**: Alta complejidad técnica, múltiples dependencias, testing avanzado o automatización CI/CD.
 
----
+
 
 ## Backend
 
