@@ -19,7 +19,6 @@
 - **Citas Programadas (Buscador/Prestador)**
 - **Cambiar Rol**
 
----
 
 ## Matriz de Casos de Prueba
 
@@ -46,7 +45,6 @@
 | TC-019 | Cambiar Rol (Buscador) | Cambiar a rol Prestador (RFN-14) | 1. Iniciar sesión como Buscador.<br>2. Acceder a la opción "Cambiar rol".<br>3. Seleccionar "Prestador". | El sistema redirige al formulario para completar el perfil profesional del prestador, manteniendo la información y el historial del usuario. | ✅ |
 | TC-020 | Cambiar Rol (Prestador) | Cambiar a rol Buscador (RFN-14) | 1. Iniciar sesión como Prestador.<br>2. Acceder a la opción "Cambiar rol".<br>3. Seleccionar "Buscador". | El sistema activa el rol de Buscador y redirige al flujo de búsqueda y agendamiento, manteniendo la información y el historial del usuario. | ✅ |
 
----
 
 ## Reglas generales y Consideraciones
 - Navegadores: Chrome, Firefox.
@@ -56,7 +54,6 @@
 - Se asume autenticación funcional en backend.
 - Tests ejecutados manualmente, no automatizados.
 
----
 
 ## 1. Estrategia de Automatización
 
@@ -119,7 +116,6 @@ Claro, aquí tienes todo el contenido en un único bloque de texto, completament
 
 Este documento describe la estrategia y el proceso para automatizar el set de pruebas funcional del frontend de la aplicación **Conectados App**.
 
----
 
 ## 1. Estrategia de Automatización
 
@@ -130,7 +126,6 @@ La estrategia consiste en traducir cada caso de prueba manual en un script autom
 3.  **Escribir los Scripts de Prueba:** Convertir cada caso de la matriz de pruebas en un script ejecutable.
 4.  **Integrar en el Flujo de Trabajo (CI/CD):** Ejecutar las pruebas automáticamente con cada cambio en el código para detectar regresiones de forma temprana.
 
----
 
 ## 2. Herramientas Recomendadas
 
@@ -140,8 +135,6 @@ Para una aplicación web moderna, las siguientes herramientas son las más adecu
 | :--- | :--- | :--- |
 | **Cypress** | Un framework de pruebas E2E todo en uno, basado en JavaScript/TypeScript. Es conocido por su facilidad de uso y velocidad. | **Ideal para empezar.** Su sintaxis es muy intuitiva y se lee casi como las pruebas manuales. Es perfecto para probar componentes de UI y flujos de usuario como el login o la búsqueda. |
 | **Playwright** | Una alternativa muy potente de Microsoft que permite controlar Chrome, Firefox y WebKit con una sola API. | Ofrece un rendimiento excepcional, gran capacidad para pruebas en paralelo y herramientas avanzadas como la generación de código. Excelente si se necesita máxima cobertura de navegadores. |
-
----
 
 ## 3. Traducción de Casos de Prueba a Código (Ejemplos con Cypress)
 
@@ -252,7 +245,6 @@ describe('Pruebas del Componente ServiceCard', () => {
 });
 ```
 
------
 
 ## 4\. Integración Continua (CI/CD)
 
