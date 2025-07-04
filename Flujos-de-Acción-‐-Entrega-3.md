@@ -20,7 +20,6 @@ El usuario con rol **BUSCADOR** se beneficia de las siguientes mejoras:
 - **Visualización de Valoraciones**:  
   Las valoraciones de los servicios y testimonios ahora se representan de forma visual con **estrellas completas y medias** (*RFN-11*), haciendo más clara y atractiva la información sobre la calidad de los servicios.
 
----
 
 ## Flujo del Usuario con Rol **PRESTADOR**
 
@@ -32,9 +31,8 @@ El usuario con rol **PRESTADOR** cuenta con una funcionalidad crucial para la ge
 - **Visualización de Valoraciones**:  
   Al igual que para los buscadores, la visualización de las valoraciones en los servicios ofrecidos por el prestador y en las reseñas de su perfil ahora se muestra con **estrellas visuales** (*RFN-11*), proporcionando una retroalimentación clara sobre la calidad de sus servicios.
 
----
 
-## Requerimientos Funcionales Implementados (Entrega 3)
+## Requerimientos Funcionales Implementados/mejorados (Entrega 3)
 
 Los siguientes requerimientos fueron implementados como parte de los flujos funcionales abordados en esta tercera entrega:
 
