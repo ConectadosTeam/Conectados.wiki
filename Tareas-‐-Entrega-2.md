@@ -45,7 +45,6 @@
 - **KAN-44**: Endpoints para filtrar servicios por zona y categoría — **4**  
   Búsqueda dinámica con múltiples parámetros.
 
----
 
 ## Frontend
 
