@@ -4,17 +4,16 @@
  
 <h2>Tabla Resumen</h2>
 
-| ID Test | Nombre del Test                         | Requerimientos Verificados |
-| ------- | --------------------------------------- | -------------------------- |
-| T1      | Registro de Usuario                     | RFN-01                     |
-| T2      | Login de Usuario                        | RFN-01                     |
-| T3      | Redirección desde Dashboard a BecomePro | RFN-01, RFN-07             |
-| T4      | Flujo para Convertirse en Profesional   | RFN-01, RFN-07             |
-| T5      | Crear Servicio                          | RFN-02, RFN-07             |
-| T6      | Cambio de Rol desde el Dashboard        | RFN-06, RFN-07             |
-| T7      | Búsqueda de Servicio por Nombre         | RFN-03, RFN-04             |
-| T8      | Agendamiento de un Servicio             | RFN-05, RFN-04             |
-
+| ID Test | Nombre del Test                         | Requerimientos Verificados | ¿Resultado Exitoso? |
+| ------- | --------------------------------------- | -------------------------- | ------------------- |
+| T1      | Registro de Usuario                     | RFN-01                     | Sí                  |
+| T2      | Login de Usuario                        | RFN-01                     | Sí                  |
+| T3      | Redirección desde Dashboard a BecomePro | RFN-01, RFN-07             | Sí                  |
+| T4      | Flujo para Convertirse en Profesional   | RFN-01, RFN-07             | Sí                  |
+| T5      | Crear Servicio                          | RFN-02, RFN-07             | Sí                  |
+| T6      | Cambio de Rol desde el Dashboard        | RFN-06, RFN-07             | Sí                  |
+| T7      | Búsqueda de Servicio por Nombre         | RFN-03, RFN-04             | Sí                  |
+| T8      | Agendamiento de un Servicio             | RFN-05, RFN-04             | Sí                  |
 
  
 <h2>T1 - Registro de Usuario</h2>
@@ -255,7 +254,19 @@ Verificar que un usuario con rol "Buscador" pueda agendar un servicio disponible
 * Mensaje de éxito
 * O bien, mensajes esperados de error como: “El prestador no trabaja ese día”.
 
-  
+<h2>Problemas Detectados Durante las Pruebas</h2>
+<p>
+Durante la ejecución de las pruebas UI automatizadas se identificaron algunos problemas importantes en el diseño y validación de los flujos. En primer lugar, se observaron <strong>inconsistencias en los mensajes de error</strong>, tanto en su formato como en su visibilidad, lo cual dificulta validar correctamente los resultados esperados. Por ejemplo, en algunos casos el mensaje de error no se renderiza con una clase identificable o no aparece en un tiempo razonable tras el fallo.
+</p>
+
+<p>
+Además, se detectó que varios test fueron diseñados con la suposición de que existía un único curso de acción exitoso, sin considerar que pueden existir múltiples resultados válidos. Un caso representativo es el del registro de usuario (T1): tanto el registro exitoso de un nuevo correo como el intento fallido de registrar un correo ya existente deben ser considerados resultados válidos y esperados, dependiendo del contexto de prueba. Sin embargo, inicialmente solo se reconocía como éxito la redirección al login, lo que llevó a fallos innecesarios en ejecuciones posteriores.
+</p>
+
+<p>
+Estos hallazgos resaltan la importancia de definir de forma más amplia y clara los criterios de éxito de cada flujo, así como de incorporar validaciones más robustas y flexibles que permitan detectar diversos comportamientos correctos según el escenario.
+</p>
+
 
 ## Requisitos previos para ejecutar las pruebas
 
