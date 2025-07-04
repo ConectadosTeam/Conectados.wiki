@@ -76,7 +76,7 @@ El trabajo se organizó en dos subgrupos:
 
 ### Entrega 3
 
-- [Jenkins](https://github.com/ConectadosTeam/Conectados/wiki/Jenkins)
+- [Jenkins](https://github.com/ConectadosTeam/Conectados/wiki/Jenkins--%E2%80%90-Entrega-3)
 
 ## Pruebas con Selenium
 
