@@ -43,7 +43,6 @@ Los siguientes requerimientos fueron implementados como parte de los flujos func
 
 Adicionalmente, se mejoró el **manejo de mensajes de error específicos en el frontend para el agendamiento de citas** (*KAN-48*), lo cual optimiza la experiencia del usuario.
 
----
 
 ## Requerimientos No Implementados (Pendientes)
 
