@@ -1,5 +1,7 @@
 # Tareas asignadas en jira
 
+
+![image](https://github.com/user-attachments/assets/4d5955a0-7b92-41a7-8534-7d08d9f5c7f7)
 ![image](https://github.com/user-attachments/assets/36959fb2-f490-40c8-8d43-4e8ed230e597)
 ![image](https://github.com/user-attachments/assets/df9297e3-7cef-464c-aa50-96cf0ef1b825)
 ![image](https://github.com/user-attachments/assets/345b38e5-1605-477b-bc0d-b8b98bfa5612)
@@ -7,8 +9,6 @@
 ![image](https://github.com/user-attachments/assets/c0862b51-0f0c-4e91-a51d-3139dac8828a)
 ![image](https://github.com/user-attachments/assets/68185f77-ef08-40cb-a382-af841b0250f7)
 ![image](https://github.com/user-attachments/assets/06b883bd-58a7-40b8-9331-959a661cbca0)
-
-
 
 ## Estimación por Story Points – Nuevas Tareas
 
