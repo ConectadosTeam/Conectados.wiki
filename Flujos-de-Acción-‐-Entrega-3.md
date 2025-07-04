@@ -46,10 +46,10 @@ Adicionalmente, se mejoró el **manejo de mensajes de error específicos en el f
 
 ## Requerimientos No Implementados (Pendientes)
 
-Los siguientes requerimientos no se abordaron en esta entrega y están pendientes para próximas iteraciones:
+Los siguientes requerimientos no se abordaron en esta entrega:
 
 - **RFN-08** – Acceso al perfil del prestador (No se ha implementado una vista directa al perfil desde la búsqueda o el detalle del servicio)
 - **RFN-09** - Notificaciones automáticas por eventos (Aún no se genera ni muestra notificación automática en panel ni por correo)
 - **RFN-12** – Edición de perfil personal del usuario (No se ha habilitado aún la funcionalidad para modificar correo, contraseña o imagen)
 - **RFN-13** – Panel de administración del sistema (No se encuentra implementado el panel exclusivo para gestionar contenido y usuarios)
-- **RFN-14** – Cambio de rol posterior al registro (No es posible alternar entre rol de buscador y prestador desde el panel)
+
