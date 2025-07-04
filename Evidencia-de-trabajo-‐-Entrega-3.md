@@ -10,24 +10,21 @@ El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que fa
 
 #### Evidencia integración con Jira:
 
-![image](https://github.com/user-attachments/assets/3a40337c-3f33-4025-aff3-3e9e9f242f75)
+![image](https://github.com/user-attachments/assets/763efe29-74c7-4103-ab12-777ca3cb767b)
+
+#### Evidencia integración con GitHub:
+
+![image](https://github.com/user-attachments/assets/21ffd8ed-dab8-4492-b9e7-8a6c28855661)
+
+
+#### Evidencia integración con Jenkins:
+
+![image](https://github.com/user-attachments/assets/fb3a0985-d9ba-4df1-b8bf-a4a48c0b6c89)
 
 
 # Jenkins
 
 ### Evidencia uso de jenkins
 
-![image](https://github.com/user-attachments/assets/1cdea4fe-0839-4b4b-95a4-900d82e04fde)
-
-![image](https://github.com/user-attachments/assets/d497aedc-9434-43c0-860c-ea94411f554d)
-
-![image](https://github.com/user-attachments/assets/bc66f2c1-a933-4cb2-ac30-b7327f9d4248)
-
-![Captura de pantalla 2025-06-11 004011](https://github.com/user-attachments/assets/2b8e1479-064e-42e9-9b6f-f5d2d418c189)
-
-![Captura de pantalla 2025-06-11 005743](https://github.com/user-attachments/assets/0d75bf64-c6b5-4e3d-a67c-c95fae534909)
-
-![Captura de pantalla 2025-06-11 005932](https://github.com/user-attachments/assets/4551f816-c43c-48b6-8f43-bda493a401ee)
-
-![Captura de pantalla 2025-06-11 131741](https://github.com/user-attachments/assets/34c357ec-92e4-4a34-8db4-d9079aab5639)
-
+![Captura de pantalla 2025-07-04 012516](https://github.com/user-attachments/assets/56433929-b775-4fe3-a401-d82805f19054)
+![image](https://github.com/user-attachments/assets/f089dd44-d0e1-46fd-be6c-f8e933c85992)
