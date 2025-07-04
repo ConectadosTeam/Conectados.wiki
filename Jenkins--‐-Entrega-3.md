@@ -114,7 +114,6 @@ CI="" npm run build
 <p>Se notifica a un canal de Slack con el estado final del build.</p>
 </li>
 </ul>
-<hr>
 <h2>Ejecución del Pipeline — Con Selenium Integrado</h2>
 <h3>Ejecución #67 — Integración de pruebas Selenium</h3>
 <p><strong>Disparador:</strong> Ejecución manual por el usuario <code inline="">Conectados</code>.<br>
@@ -167,7 +166,7 @@ ChromeDriver mismatch with Chromium version 138.x
 </li>
 </ul>
 <p>Pero <strong>el entorno de Jenkins en Azure no permitió la creación estable de sesiones Chrome</strong> en el contexto del contenedor Jenkins.</p>
-<hr>
+
 <h2>Conclusiones</h2>
 <ul>
 <li>
