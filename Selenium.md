@@ -4,16 +4,17 @@
  
 <h2>Tabla Resumen</h2>
 
-| ID Test | Nombre del Test                         | Requerimientos Verificados | ¿Resultado Exitoso? |
-| ------- | --------------------------------------- | -------------------------- | ------------------- |
-| T1      | Registro de Usuario                     | RFN-01                     | Sí                  |
-| T2      | Login de Usuario                        | RFN-01                     | Sí                  |
-| T3      | Redirección desde Dashboard a BecomePro | RFN-01, RFN-07             | Sí                  |
-| T4      | Flujo para Convertirse en Profesional   | RFN-01, RFN-07             | Sí                  |
-| T5      | Crear Servicio                          | RFN-02, RFN-07             | Sí                  |
-| T6      | Cambio de Rol desde el Dashboard        | RFN-06, RFN-07             | Sí                  |
-| T7      | Búsqueda de Servicio por Nombre         | RFN-03, RFN-04             | Sí                  |
-| T8      | Agendamiento de un Servicio             | RFN-05, RFN-04             | Sí                  |
+| ID Test | Nombre del Test                         | Requerimientos Verificados | ¿Pasó a la Primera Ejecución? | ¿Resultado Exitoso? |
+| ------- | --------------------------------------- | -------------------------- | ----------------------------- | ------------------- |
+| T1      | Registro de Usuario                     | RFN-01                     | ❌                            | ✅                  |
+| T2      | Login de Usuario                        | RFN-01                     | ✅                            | ✅                  |
+| T3      | Redirección desde Dashboard a BecomePro | RFN-01, RFN-07             | ✅                            | ✅                  |
+| T4      | Flujo para Convertirse en Profesional   | RFN-01, RFN-07             | ✅                            | ✅                  |
+| T5      | Crear Servicio                          | RFN-02, RFN-07             | ✅                            | ✅                  |
+| T6      | Cambio de Rol desde el Dashboard        | RFN-06, RFN-07             | ✅                            | ✅                  |
+| T7      | Búsqueda de Servicio por Nombre         | RFN-03, RFN-04             | ✅                            | ✅                  |
+| T8      | Agendamiento de un Servicio             | RFN-05, RFN-04             | ❌                            | ✅                  |
+
 
  
 <h2>T1 - Registro de Usuario</h2>
