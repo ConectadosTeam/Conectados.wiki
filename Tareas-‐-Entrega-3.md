@@ -71,19 +71,15 @@
 **Calificación:** 5 puntos  
 **Justificación:** Permite editar datos persistentes del usuario; requiere validaciones, control de permisos y actualizaciones en base de datos.
 
----
 
 ### KAN-63: Implementar RFN-13 – Panel de administración del sistema  
 **Calificación:** 6 puntos  
 **Justificación:** Desarrollo de vista restringida para administración, manejo de roles, carga de datos y permisos especiales.
 
----
 
 ### KAN-64: Implementar RFN-14 – Cambio de rol posterior al registro  
 **Calificación:** 5 puntos  
 **Justificación:** Cambio de estado del usuario con efecto en navegación y permisos; requiere actualización dinámica del contexto del usuario.
-
----
 
 ## tareas adicionales
 
@@ -91,76 +87,59 @@
 **Calificación:** 2 puntos  
 **Justificación:** Requiere síntesis de avances técnicos y visuales para exposición final; involucra documentación y diseño de presentación.
 
----
-
 ### KAN-66: Registro de usuario   
 **Calificación:** 3 puntos  
 **Justificación:** Desarrollo de flujo inicial con validaciones y persistencia básica; lógica simple pero crítica.
-
----
 
 ### KAN-67: Iniciar sesión usuario   
 **Calificación:** 3 puntos  
 **Justificación:** Flujo de autenticación y manejo de sesión; requiere integración con backend y control de errores.
 
----
 
 ### KAN-68: Visualización de dashboard de usuario  
 **Calificación:** 4 puntos  
 **Justificación:** Renderización de vista dinámica con datos asociados al usuario; manejo de estado y condiciones visuales.
 
----
 
 ### KAN-69: Creación de perfil profesional  
 **Calificación:** 4 puntos  
 **Justificación:** Formulario con múltiples campos, validaciones específicas y almacenamiento; requiere conexión con API.
 
----
 
 ### KAN-70: Creación de servicio  
 **Calificación:** 5 puntos  
 **Justificación:** Componente complejo con dependencias de categoría, zona, disponibilidad y validaciones cruzadas.
 
----
+
 
 ### KAN-71: Cambio de rol  
 **Calificación:** 4 puntos  
 **Justificación:** Selección y modificación del contexto activo del usuario, con actualización de vista y navegación.
 
----
 
 ### KAN-72: Buscar un servicio  
 **Calificación:** 3 puntos  
 **Justificación:** Implementación de búsqueda con filtrado y renderizado dinámico de resultados.
 
----
-
 ### KAN-73: Agendar un servicio  
 **Calificación:** 5 puntos  
 **Justificación:** Formulario con validaciones de disponibilidad, horarios y conexión PUT con backend.
 
----
 
 ### KAN-74: Creación de video de avance entrega 3  
 **Calificación:** 2 puntos  
 **Justificación:** Elaboración de material audiovisual que resume el trabajo; requiere edición y narrativa clara.
 
----
 
 ### KAN-75: Documentación Wiki Avance Entrega 3  
 **Calificación:** 2 puntos  
 **Justificación:** Escritura técnica sobre el progreso y decisiones del proyecto; bajo esfuerzo técnico pero importante.
 
----
-
 ### KAN-76: Diseñar pruebas necesarias para los requerimientos no implementados  
 **Calificación:** 4 puntos  
 **Justificación:** Análisis de requisitos, redacción de casos de prueba y validaciones esperadas; lógica moderada.
 
----
 
 ### KAN-77: Modificación Jenkins para incorporar pruebas con Selenium  
 **Calificación:** 6 puntos  
 **Justificación:** Integración de pruebas automáticas en CI/CD; requiere dominio de Jenkins y scripts de ejecución automatizada.
-
----
