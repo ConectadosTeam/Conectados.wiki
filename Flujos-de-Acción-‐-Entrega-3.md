@@ -2,7 +2,7 @@
 
 Durante el desarrollo de la aplicación **Conectados** en esta tercera entrega, se han incorporado funcionalidades clave que mejoran la experiencia de búsqueda y agendamiento, la gestión de citas por parte de los prestadores, y la visualización de información crucial. Estas mejoras fortalecen la interacción y la usabilidad de la plataforma tanto para **buscadores** como para **prestadores**.
 
----
+
 
 ## Flujo del Usuario con Rol **BUSCADOR**
 
