@@ -44,13 +44,23 @@ El trabajo se organizó en dos subgrupos:
 - [Tareas →](https://github.com/ConectadosTeam/Conectados/wiki/Tareas-%E2%80%90-Entrega-3)
 
 ## Evidencia del Trabajo 
- 
-- [Evidencia de trabajo entrega 1 →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo)
-- [Evidencia de trabajo entrega 2 →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo-entrega-2)
+
+### Entrega 1
+
+- [Evidencia de trabajo →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo)
+
+### Entrega 2
+
+- [Evidencia de trabajo →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo-entrega-2)
+
+### Entrega 3
+
+- [Evidencia de trabajo →](https://github.com/ConectadosTeam/Conectados/wiki/Evidencia-de-trabajo-%E2%80%90-Entrega-3)
 
 ## Estrategia de Pruebas
 
 ### Entrega 1
+
 - [Testing Funcional Manual Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Funcional-Manual-Frontend)
 - [Testing Unitario Frontend →](https://github.com/ConectadosTeam/Conectados/wiki/Testing-Unitario-Frontend)
 
